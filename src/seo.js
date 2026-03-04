@@ -1,11 +1,11 @@
 export function injectSEO({ title, description, schema }) {
     // Update Title
-    document.title = title ? `${title} | Hair Symmetry` : 'Hair Symmetry | Body and Mind Symmetry';
+    document.title = title ? `${title} | A Deja Vu Experience` : 'A Deja Vu Experience | Waxahachie, TX';
 
     // Update Meta Description
     let metaDesc = document.querySelector('meta[name="description"]');
     if (metaDesc) {
-        metaDesc.setAttribute('content', description || 'Hair Symmetry in Wexford, PA. Bring out your natural beauty with our premium hair coloring, styling, and wellness services. Established 1982.');
+        metaDesc.setAttribute('content', description || 'A Deja Vu Experience in Waxahachie, TX. Book with Adayshia — master stylist specializing in sew-ins, knotless braids, quick weaves, sleek styles, wigs, and more.');
     }
 
     // Inject Schema

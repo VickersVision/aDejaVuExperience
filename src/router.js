@@ -9,57 +9,53 @@ import { BlogPostPage } from './pages/BlogPostPage.js';
 import { IndividualServicePage } from './pages/IndividualServicePage.js';
 import { AboutPage } from './pages/AboutPage.js';
 import { ContactPage } from './pages/ContactPage.js';
-import { DonateHairPage } from './pages/DonateHairPage.js';
-import { SalonCareersPage } from './pages/SalonCareersPage.js';
 
 const routes = {
     '/': HomePage,
-    '/services': ServicePage, // Renders default services directory
-    '/the-team': TeamDirectoryPage, // Renders team directory
+    '/services': ServicePage,
+    '/the-team': TeamDirectoryPage,
     '/shop': ShopPage,
     '/book': BookingPage,
     '/blog': BlogIndexPage,
-    '/about-our-story': AboutPage,
-    '/about': AboutPage,  // alias — both /about and /about-our-story work
+    '/about': AboutPage,
+    '/about-adayshia': AboutPage,
     '/contact': ContactPage,
-    '/salon-careers': SalonCareersPage,
-    '/donate-hair': DonateHairPage,
     '/policies-faq': () => `
         <div class="section container" style="max-width: 800px; padding: 5rem 1rem;">
             <h1 style="margin-bottom: 0.5rem;">Policies &amp; FAQ</h1>
-            <p style="color: #666; font-size: 1.05rem; margin-bottom: 3rem; border-bottom: 1px solid #eee; padding-bottom: 2rem;">Last updated February 2026 — Please review our policies before booking.</p>
+            <p style="color: #666; font-size: 1.05rem; margin-bottom: 3rem; border-bottom: 1px solid #eee; padding-bottom: 2rem;">Last updated March 2026 — Please review our policies before booking.</p>
 
             <h2 style="font-size: 1.4rem; margin-bottom: 1rem;">Cancellation &amp; No-Show Policy</h2>
-            <p style="line-height: 1.8; margin-bottom: 2rem;">We understand that life happens. We ask that you give us <strong>24 hours notice</strong> if you need to cancel or reschedule your appointment. Repeat no-shows or last-minute cancellations (under 2 hours) may result in a cancellation fee or a deposit requirement for future bookings.</p>
+            <p style="line-height: 1.8; margin-bottom: 2rem;">We understand that life happens. We ask that you give us <strong>24 hours notice</strong> if you need to cancel or reschedule your appointment. Cancellations under 24 hours forfeit the deposit paid at booking. Repeat no-shows may be asked to prepay in full for future appointments.</p>
 
             <h2 style="font-size: 1.4rem; margin-bottom: 1rem;">Late Arrivals</h2>
-            <p style="line-height: 1.8; margin-bottom: 2rem;">If you arrive more than <strong>15 minutes late</strong>, we may need to modify your services to fit the remaining time, or reschedule you to protect the appointment of the client after you. Please call ahead if you are running behind — we'll do our best to accommodate you.</p>
+            <p style="line-height: 1.8; margin-bottom: 2rem;">If you arrive more than <strong>15 minutes late</strong>, your appointment may need to be rescheduled to protect the next client's time. Please text ahead if you're running behind — we always do our best to accommodate.</p>
 
-            <h2 style="font-size: 1.4rem; margin-bottom: 1rem;">Color Services &amp; Consultations</h2>
-            <p style="line-height: 1.8; margin-bottom: 2rem;">All first-time color clients and clients requesting a significant change (e.g. bleach/lift, color correction) are required to complete a <strong>complimentary consultation</strong> prior to the service being performed. This ensures we fully understand your hair history and goals, and helps us avoid any surprises on the day of your appointment.</p>
+            <h2 style="font-size: 1.4rem; margin-bottom: 1rem;">Hair Requirements</h2>
+            <p style="line-height: 1.8; margin-bottom: 2rem;">All clients must arrive with hair <strong>fully washed and completely dry</strong> unless otherwise specified. Hair that is not prepped may result in rescheduling or an additional prep fee.</p>
 
-            <h2 style="font-size: 1.4rem; margin-bottom: 1rem;">Product Returns</h2>
-            <p style="line-height: 1.8; margin-bottom: 2rem;">We stand behind every product we retail. If a product does not work for your hair type, bring it back within <strong>30 days</strong> (with receipt) and we'll exchange it for something better suited for you.</p>
-
-            <h2 style="font-size: 1.4rem; margin-bottom: 1rem;">Children in the Salon</h2>
-            <p style="line-height: 1.8; margin-bottom: 2rem;">For the safety of all clients and the comfort of your service experience, we ask that children not receiving services be supervised by a responsible adult who is not receiving a service at the time.</p>
+            <h2 style="font-size: 1.4rem; margin-bottom: 1rem;">Hair Extensions</h2>
+            <p style="line-height: 1.8; margin-bottom: 2rem;">Extensions are <strong>not provided</strong>. Clients are responsible for purchasing and bringing all necessary hair extensions, bundles, closures, or frontals to the appointment. Adayshia can provide guidance on quantity and type — just ask when booking!</p>
 
             <h2 style="font-size: 1.4rem; margin-bottom: 1rem;">Frequently Asked Questions</h2>
             <p style="font-weight: bold; margin-bottom: 0.25rem;">Do I need an appointment?</p>
-            <p style="line-height: 1.8; margin-bottom: 1.5rem;">Yes — we are an appointment-based salon. Walk-ins are welcome but not guaranteed. <a href="/book" style="color: var(--c-sage); font-weight: bold;">Book online here</a> or call <a href="tel:+17249354450" style="color: var(--c-sage); font-weight: bold;">(724) 935-4450</a>.</p>
+            <p style="line-height: 1.8; margin-bottom: 1.5rem;">Yes — all services are by appointment only. <a href="/book" style="color: var(--c-rose); font-weight: bold;">Book online here.</a></p>
 
-            <p style="font-weight: bold; margin-bottom: 0.25rem;">What should I bring to a color consultation?</p>
-            <p style="line-height: 1.8; margin-bottom: 1.5rem;">Bring reference photos — Pinterest boards, Instagram saves, or screenshots work great. The more visual references you have, the better we can align on your vision.</p>
+            <p style="font-weight: bold; margin-bottom: 0.25rem;">Where are you located?</p>
+            <p style="line-height: 1.8; margin-bottom: 1.5rem;">A Deja Vu Experience is a <strong>home-based private suite</strong> in Waxahachie, TX. Your exact address is sent the day before your appointment via text message.</p>
 
-            <p style="font-weight: bold; margin-bottom: 0.25rem;">Do you accept credit cards?</p>
-            <p style="line-height: 1.8; margin-bottom: 2rem;">Yes, we accept all major credit cards, debit cards, cash, and Venmo.</p>
+            <p style="font-weight: bold; margin-bottom: 0.25rem;">Can I bring food and drinks?</p>
+            <p style="line-height: 1.8; margin-bottom: 1.5rem;">Yes! Food, drinks, and working from your laptop during your appointment are all welcome. We want you to be comfortable.</p>
 
-            <div style="margin-top: 3rem; padding: 2rem; background: var(--c-sage-light); border-radius: 8px; text-align: center;">
+            <p style="font-weight: bold; margin-bottom: 0.25rem;">What forms of payment are accepted?</p>
+            <p style="line-height: 1.8; margin-bottom: 2rem;">We accept Cash App, Zelle, Apple Pay, and cash. Please be prepared with your payment method at the end of your appointment.</p>
+
+            <div style="margin-top: 3rem; padding: 2rem; background: var(--c-rose-light); border-radius: 8px; text-align: center;">
                 <h3 style="margin-bottom: 0.5rem;">Still have questions?</h3>
-                <p style="margin-bottom: 1.5rem;">We're always happy to chat. Give us a call or send us a message.</p>
+                <p style="margin-bottom: 1.5rem;">DM @adejavuexperience on Instagram or reach out via the contact page.</p>
                 <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
-                    <a href="/contact" class="btn btn-primary">Contact Us</a>
-                    <a href="tel:+17249354450" class="btn btn-outline">(724) 935-4450</a>
+                    <a href="/contact" class="btn btn-primary">Contact Adayshia</a>
+                    <a href="https://www.instagram.com/adejavuexperience/" target="_blank" rel="noopener noreferrer" class="btn btn-instagram">📸 @adejavuexperience</a>
                 </div>
             </div>
         </div>

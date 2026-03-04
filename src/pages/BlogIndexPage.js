@@ -13,8 +13,8 @@ const categoryLabels = {
 
 export function BlogIndexPage() {
     injectSEO({
-        title: 'Blog | Hair Symmetry | Wexford, PA',
-        description: 'Industry insights, expert advice, and the latest trends from our master stylists at Hair Symmetry.',
+        title: 'Blog | A Deja Vu Experience',
+        description: 'Hair care tips, styling guides, and expert advice from Adayshia — master stylist at A Deja Vu Experience in Waxahachie, TX.',
     });
 
     const urlParams = new URLSearchParams(window.location.search);

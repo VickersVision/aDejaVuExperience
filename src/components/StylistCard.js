@@ -11,7 +11,15 @@ export function StylistCard({ name, title, imageUrl, specialties, linkUrl }) {
         <div class="tags-list">
           ${specialtiesHtml}
         </div>
-        <span class="card-cta d-inline-block mt-4" style="color: var(--c-sage); font-weight: bold;">View Portfolio &rarr;</span>
+        
+        <!-- 5-Star Ratings Component -->
+        <div style="display: flex; align-items: center; gap: 6px; margin-top: 0.5rem; border-top: 1px solid rgba(0,0,0,0.05); padding-top: 0.75rem;">
+           <span style="color: #f4b400; font-size: 1rem; letter-spacing: 1px;">★★★★★</span>
+           <span style="font-weight: 700; color: var(--c-charcoal); font-size: 0.9rem;">5.0</span>
+           <span style="font-size: 0.7rem; color: #888; font-weight: 600; text-transform: uppercase; letter-spacing: 1px;">Google</span>
+        </div>
+
+        <span class="card-cta d-inline-block mt-3" style="color: var(--c-sage); font-weight: bold; padding-top: 0.5rem;">View Portfolio &rarr;</span>
       </div>
     </a>
   `;

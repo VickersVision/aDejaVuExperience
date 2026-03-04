@@ -16,7 +16,7 @@ function renderPLP() {
       <div class="text-center mb-4">
         <h1>Retail Collection</h1>
         <p style="font-size: 1.15rem; color: var(--c-charcoal); font-style: italic; max-width: 600px; margin: 0 auto 1.5rem; border-left: 4px solid var(--c-sage); padding-left: 1rem; text-align: left;">
-          Shop our curated collection of professional salon products in Wexford, PA. From Olaplex bond builders to eco-safe styling formulations, maintain your salon-perfect look at home.
+          Shop Adayshia's curated collection of professional salon products used at A Deja Vu Experience. From nourishing leave-ins to braid sprays and edge controls — extend your salon results at home.
         </p>
       </div>
       <div class="grid grid-3">
@@ -53,10 +53,21 @@ function renderPDP(slug) {
           <strong style="color: var(--color-primary); text-transform: uppercase; font-size: 0.85rem;">${product.brand}</strong>
           <h1 style="margin-top: 8px;">${product.title}</h1>
           <div class="price h3">${product.price}</div>
-          <p class="mt-4">Our high-end salon products maintain and preserve your hair's integrity between visits.</p>
-          <a href="/book" class="btn btn-primary mt-4 w-100" style="width: 100%; padding: 16px; display: inline-block; text-align: center;">Get Consultation / Book</a>
+          <p class="mt-4">Our high-end salon products maintain and preserve your hair's integrity between visits. Add to your cart to reserve for in-salon pickup.</p>
           
-          <div class="details mt-4">
+          <div style="display: flex; gap: 1rem; align-items: stretch; margin-top: 2rem;">
+              <div style="display: flex; align-items: center; border: 1px solid var(--c-border); border-radius: 6px; background: white; overflow: hidden;">
+                  <button onclick="let q=document.getElementById('qty'); q.value=Math.max(1,parseInt(q.value)-1)" style="background: none; border: none; padding: 0.5rem 1rem; cursor: pointer; font-size: 1.25rem;">−</button>
+                  <input type="number" id="qty" value="1" min="1" style="width: 40px; text-align: center; border: none; font-weight: bold; font-size: 1rem; -moz-appearance: textfield; pointer-events: none;" />
+                  <button onclick="let q=document.getElementById('qty'); q.value=parseInt(q.value)+1" style="background: none; border: none; padding: 0.5rem 1rem; cursor: pointer; font-size: 1.25rem;">+</button>
+              </div>
+              <button onclick="alert('Added ' + document.getElementById('qty').value + 'x ${product.title} to your bag for in-salon pickup!')" class="btn btn-primary" style="flex-grow: 1; display: flex; align-items: center; justify-content: center; gap: 0.5rem;">
+                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+                 Add to Cart
+              </button>
+          </div>
+          
+          <div class="details mt-4" style="margin-top: 2rem;">
             <h4>Benefits</h4>
             <ul style="margin-left: 20px; margin-bottom: 24px;">
               ${product.benefits ? product.benefits.map(b => `<li style="margin-bottom: 4px;">${b}</li>`).join('') : `

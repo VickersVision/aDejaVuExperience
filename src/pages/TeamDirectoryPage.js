@@ -7,9 +7,9 @@ export function TeamDirectoryPage() {
       <section class="section bg-sage-light text-center">
         <div class="container">
           <span class="overline">The Artists</span>
-          <h1>Meet Our Team</h1>
+          <h1>Meet Your Stylist</h1>
           <p style="font-size: 1.15rem; color: var(--c-charcoal); font-style: italic; max-width: 600px; margin: 0 auto 1rem; border-left: 4px solid var(--c-sage); padding-left: 1rem; text-align: left;">
-            Discover the premier hair stylists, color specialists, and beauty experts of Wexford, PA. Our dedicated team at Hair Symmetry continually advances their education to master the latest trends in balayage, precision cuts, and luxury treatments.
+            Adayshia is a top-rated hair stylist based in Waxahachie, TX. With 10+ years in the industry, her expertise covers sew-ins, knotless braids, quick weaves, sleek styles, wigs, and more. Every appointment is an experience crafted with care.
           </p>
         </div>
       </section>
@@ -44,8 +44,7 @@ export function TeamDirectoryPage() {
           <h2 style="color: white; font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 1rem;">Book Your Appointment Today</h2>
           <p style="color: rgba(255,255,255,0.75); font-size: 1.15rem; max-width: 550px; margin: 0 auto 2.5rem;">Each of our stylists brings a unique expertise. Reserve your chair online or give us a call — we'd love to hear what you're envisioning.</p>
           <div style="display: flex; gap: 1.5rem; justify-content: center; flex-wrap: wrap;">
-            <a href="/book" style="background: var(--c-sage); color: white; padding: 1rem 2.5rem; border-radius: 50px; font-size: 1rem; font-weight: 700; text-decoration: none; transition: background 0.2s;" onmouseover="this.style.background='#5a7a5a'" onmouseout="this.style.background='var(--c-sage)'">📅 Book Online</a>
-            <a href="tel:+17249354450" style="background: transparent; color: white; padding: 1rem 2.5rem; border-radius: 50px; font-size: 1rem; font-weight: 700; text-decoration: none; border: 2px solid rgba(255,255,255,0.4); transition: border-color 0.2s;" onmouseover="this.style.borderColor='white'" onmouseout="this.style.borderColor='rgba(255,255,255,0.4)'">📞 (724) 935-4450</a>
+            <a href="https://adejavuexperience.as.me/schedule/7d7c90a0" target="_blank" rel="noopener noreferrer" style="background: var(--c-sage); color: white; padding: 1rem 2.5rem; border-radius: 50px; font-size: 1rem; font-weight: 700; text-decoration: none; transition: background 0.2s;">📅 Book Online ↗</a>
           </div>
         </div>
       </section>
@@ -55,7 +54,7 @@ export function TeamDirectoryPage() {
         <div style="background: white; border: 1px solid var(--c-border); padding: 2.5rem 3rem; border-radius: var(--radius-lg); text-align: center; box-shadow: var(--shadow-sm);">
           <span style="font-size: 2rem; display: block; margin-bottom: 1rem;">⭐⭐⭐⭐⭐</span>
           <h3 style="color: var(--c-charcoal); margin-bottom: 0.5rem; font-size: 1.8rem;">Love your new look?</h3>
-          <p style="color: #666; margin: 0 auto 1.5rem; max-width: 600px; font-size: 1.05rem;">The greatest compliment we can receive is a 5-star Google review. It helps our small business and independent artists thrive in Wexford.</p>
+          <p style="color: #666; margin: 0 auto 1.5rem; max-width: 600px; font-size: 1.05rem;">The greatest compliment we can receive is a 5-star Google review. It helps Adayshia continue doing what she loves and serves as encouragement to keep delivering the best.</p>
           <button onclick="document.getElementById('team-review-modal').style.display='flex'" class="btn" style="background: #4285F4; color: white; border: none; font-weight: bold; padding: 1rem 2rem; border-radius: 50px; cursor: pointer; font-size: 1.1rem; transition: transform 0.2s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">Rate Your Stylist on Google</button>
         </div>
       </section>
@@ -75,11 +74,11 @@ export function TeamDirectoryPage() {
 
               <div style="background: #f8f9fa; padding: 1rem; border-radius: 12px; margin-bottom: 1.5rem; display: inline-block;">
                   <!-- QR code targeting Google Review -->
-                  <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://g.page/r/HairSymmetryWexford/review" alt="Scan to Review" style="width: 150px; height: 150px; display: block; margin: 0 auto; border-radius: 8px; border: 1px solid #ddd;" />
+                  <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://www.instagram.com/adejavuexperience/" alt="Scan to follow on Instagram" style="width: 150px; height: 150px; display: block; margin: 0 auto; border-radius: 8px; border: 1px solid #ddd;" />
                   <span style="font-size: 0.8rem; color: #888; display: block; margin-top: 0.5rem; font-weight: 500;">Scan to open on phone</span>
               </div>
 
-              <a href="https://g.page/r/HairSymmetryWexford/review" target="_blank" onclick="document.getElementById('team-review-modal').style.display='none'" class="btn" style="display: block; width: 100%; border-radius: 30px; font-weight: bold; font-size: 1.1rem; padding: 1rem; background: #4285F4; color: white; text-decoration: none;">Write 5-Star Google Review</a>
+              <a href="https://www.instagram.com/adejavuexperience/" target="_blank" onclick="document.getElementById('team-review-modal').style.display='none'" class="btn" style="display: block; width: 100%; border-radius: 30px; font-weight: bold; font-size: 1.1rem; padding: 1rem; background: #4285F4; color: white; text-decoration: none;">Follow on Instagram ↗</a>
           </div>
       </div>
     </div>

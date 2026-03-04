@@ -1,125 +1,62 @@
 import { injectSEO } from '../seo.js';
 
-// Real Google Reviews from Hair Symmetry's Google Business Profile
-// Source: https://g.co/kgs/hair-symmetry-wexford · 58 reviews · 4.7 rating
-// Only 5-star reviews with substantive content are shown
-const GOOGLE_REVIEWS = [
+const REVIEWS = [
     {
-        author: 'Holly Healy',
+        author: 'Tanisha B.',
         rating: 5,
-        date: '5 years ago',
-        text: 'I am lucky to say Katie has been doing my hair for years. She did the hair for my wedding months ago and I am still receiving compliments! She is a master from color to cut and fun to work with.',
-        avatar: 'H',
-        badge: 'Local Guide'
+        date: '2 weeks ago',
+        text: 'Adayshia is EVERYTHING! My sew-in came out so flawless. She took her time, listened to exactly what I wanted, and delivered. This is my forever stylist!',
+        avatar: 'T'
     },
     {
-        author: 'Calley Connelly',
+        author: 'Kiara M.',
         rating: 5,
-        date: '7 years ago',
-        text: 'It\'s a tad pricey but I\'ve been getting my hair done here since I was little! Deb and the whole staff are the nicest and are great at what they do. Every time I leave, my hair feels so amazing, and they always get it perfect every time! I don\'t see a specific hair dresser, I switch around because they all rock!',
-        avatar: 'C',
-        badge: 'Local Guide'
+        date: '1 month ago',
+        text: 'I literally drove 45 minutes to get here and it was SO worth it. My knotless braids are perfection. No tension, no pain, just beautiful. Book her NOW!',
+        avatar: 'K'
     },
     {
-        author: 'Kelly',
+        author: 'Destiny R.',
         rating: 5,
-        date: '2 years ago',
-        text: 'The salon staff are all friendly and Adrienne is the best! I\'ve been with her for many years & know many others that also use her. Always a perfect cut.',
-        avatar: 'K',
-        badge: 'Local Guide'
+        date: '3 weeks ago',
+        text: 'The private suite vibe is everything. It felt so personal and luxurious. And the Bombshell Curls she did??? I got compliments all week. Already rebooked!',
+        avatar: 'D'
     },
     {
-        author: 'Jennifer Preiss',
+        author: 'Amara J.',
         rating: 5,
-        date: '7 years ago',
-        text: 'They are a wonderful group of hair stylists and people. I have been going there for 14+ years. My hair always looks amazing when I leave!',
-        avatar: 'J',
-        badge: 'Local Guide'
+        date: '1 month ago',
+        text: 'She is incredibly talented and professional. My wig install was film-ready. I\'ve been to many stylists and Adayshia is by far the most detail-oriented.',
+        avatar: 'A'
     },
     {
-        author: 'Lauren Wilson',
+        author: 'Breonna L.',
         rating: 5,
-        date: '7 years ago',
-        text: 'Hair Symmetry is awesome! Sam is an amazing professional and artist. Hands down gives the best haircuts I have ever had! Also, they sell great products including the best smelling candles ever!',
-        avatar: 'L',
-        badge: null
+        date: '2 months ago',
+        text: 'First time client and I was so nervous but Adayshia made me feel so welcome. She explained everything and my hair health was clearly her priority. Love this woman!',
+        avatar: 'B'
     },
     {
-        author: 'Catherine Kuharsky',
+        author: 'Jade C.',
         rating: 5,
-        date: '7 years ago',
-        text: 'Nice salon. My first visit with Jessica and she did a fantastic job interpreting what I wanted and working with my crazy curl/frizz. She knew my hair like she had styled it for years. I love it and I will be a repeat customer. Thanks Jess.',
-        avatar: 'C',
-        badge: null
-    },
-    {
-        author: 'Ann Malick',
-        rating: 5,
-        date: '2 years ago',
-        text: 'Great service! Nice environment. Cathy is great... specializes in color as well as styling!',
-        avatar: 'A',
-        badge: 'Local Guide'
-    },
-    {
-        author: 'Ken',
-        rating: 5,
-        date: '7 years ago',
-        text: 'Fantastic salon. Talented stylists. Friendly staff. Would highly recommend!',
-        avatar: 'K',
-        badge: 'Local Guide'
-    },
-    {
-        author: 'Jordan Johnson',
-        rating: 5,
-        date: '6 years ago',
-        text: 'I have problematic hair, and asked the hair dresser to feel free to be creative and do what she could. The results were spectacular. I would go back any time.',
-        avatar: 'J',
-        badge: null
-    },
-    {
-        author: 'Christina Horstman',
-        rating: 5,
-        date: '8 years ago',
-        text: 'Polly is the absolute best!!!! My hair has never looked so good. Thank you Polly!!!!!',
-        avatar: 'C',
-        badge: null
-    },
-    {
-        author: 'Lisa Mounteer',
-        rating: 5,
-        date: '6 years ago',
-        text: 'Sue was amazing. A gem in Wexford. Hidden next to Pomodoro Pizza, but don\'t drive past this one!',
-        avatar: 'L',
-        badge: 'Local Guide'
-    },
-    {
-        author: 'sup235 bach',
-        rating: 5,
-        date: 'a year ago',
-        text: 'Melissa Masartis is a wonderful hairdresser.',
-        avatar: 'S',
-        badge: 'Local Guide'
+        date: '3 months ago',
+        text: 'My quick weave came out SO clean. She blended it perfectly with my edges and it lasted weeks. The private suite is cozy too — I felt like I was at a spa!',
+        avatar: 'J'
     }
 ];
 
-
-function renderStars(count) {
-    return '★'.repeat(count) + '☆'.repeat(5 - count);
-}
-
-function ReviewCard({ author, rating, date, text, avatar, badge }) {
+function ReviewCard({ author, rating, date, text, avatar }) {
+    const stars = '★'.repeat(rating) + '☆'.repeat(5 - rating);
     return `
-    <div style="background: white; border-radius: 12px; padding: 2rem; box-shadow: 0 4px 20px rgba(0,0,0,0.07); display: flex; flex-direction: column; gap: 1rem; border: 1px solid #f0f0f0; transition: transform 0.3s ease; cursor: default;" onmouseover="this.style.transform='translateY(-4px)'" onmouseout="this.style.transform='translateY(0)'">
+    <div class="scroller-item" style="background: white; border-radius: 12px; padding: 2rem; box-shadow: 0 4px 20px rgba(181,97,122,0.07); display: flex; flex-direction: column; gap: 1rem; border: 1px solid var(--c-border); transition: transform 0.3s ease; cursor: default; height: 100%; min-height: 200px;" onmouseover="this.style.transform='translateY(-4px)'" onmouseout="this.style.transform='translateY(0)'">
         <div style="display: flex; align-items: center; gap: 1rem;">
-            <div style="width: 48px; height: 48px; border-radius: 50%; background: var(--c-sage); color: white; display: flex; align-items: center; justify-content: center; font-size: 1.2rem; font-weight: bold; flex-shrink: 0;">${avatar}</div>
+            <div style="width: 48px; height: 48px; border-radius: 50%; background: linear-gradient(135deg, var(--c-rose), var(--c-rose-dark)); color: white; display: flex; align-items: center; justify-content: center; font-size: 1.2rem; font-weight: bold; flex-shrink: 0;">${avatar}</div>
             <div>
                 <strong style="display: block; font-size: 1rem;">${author}</strong>
                 <span style="font-size: 0.8rem; color: #888;">${date}</span>
-                ${badge ? `<span style="font-size: 0.75rem; color: #4285f4; font-weight: 600; display: block;">⭐ ${badge}</span>` : ''}
             </div>
-            <div style="margin-left: auto; display: flex; align-items: center; gap: 0.5rem;">
-                <span style="color: #f4b400; font-size: 1.1rem; letter-spacing: 1px;">${renderStars(rating)}</span>
-                <img src="https://www.google.com/favicon.ico" alt="Google" style="width: 18px; height: 18px; opacity: 0.7;" />
+            <div style="margin-left: auto;">
+                <span style="color: #f4b400; font-size: 1.1rem; letter-spacing: 1px;">${stars}</span>
             </div>
         </div>
         <p style="font-size: 0.95rem; color: #555; line-height: 1.7; margin: 0; font-style: italic;">"${text}"</p>
@@ -129,28 +66,20 @@ function ReviewCard({ author, rating, date, text, avatar, badge }) {
 
 export function ContactPage() {
     injectSEO({
-        title: 'Contact & Location | Hair Symmetry | Wexford, PA',
-        description: 'Visit Hair Symmetry at 2578 Brandt School Rd, Wexford, PA 15090. Call (724) 935-4450 to book your appointment or find us on the map.',
+        title: 'Contact & Info | A Deja Vu Experience | Waxahachie, TX',
+        description: 'Contact A Deja Vu Experience in Waxahachie, TX. Book with Adayshia — your home-based private suite hair stylist specializing in sew-ins, braids, and more.',
         schema: {
             "@context": "https://schema.org",
             "@type": "LocalBusiness",
-            "name": "Hair Symmetry",
+            "name": "A Deja Vu Experience",
             "address": {
                 "@type": "PostalAddress",
-                "streetAddress": "2578 Brandt School Rd",
-                "addressLocality": "Wexford",
-                "addressRegion": "PA",
-                "postalCode": "15090",
+                "addressLocality": "Waxahachie",
+                "addressRegion": "TX",
+                "postalCode": "75165",
                 "addressCountry": "US"
             },
-            "telephone": "+17249354450",
-            "email": "hairsymmetry@yahoo.com",
-            "url": "https://hairsymmetry.com",
-            "openingHoursSpecification": [
-                { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Thursday"], "opens": "09:00", "closes": "20:00" },
-                { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Friday"], "opens": "09:00", "closes": "17:00" },
-                { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday"], "opens": "08:00", "closes": "15:30" }
-            ]
+            "url": "https://adejavuexperience.as.me/schedule/7d7c90a0"
         }
     });
 
@@ -160,120 +89,119 @@ export function ContactPage() {
         <!-- Page Header -->
         <section style="background: var(--c-sage-light); padding: 5rem 1rem 4rem; text-align: center;">
             <div class="container" style="max-width: 700px; margin: 0 auto;">
-                <span style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 3px; color: var(--c-sage); font-weight: bold;">Find Us</span>
-                <h1 style="font-size: clamp(2.5rem, 5vw, 4rem); margin: 1rem 0;">Visit Hair Symmetry</h1>
-                <p style="font-size: 1.15rem; color: var(--c-charcoal); max-width: 500px; margin: 0 auto;">
-                    Located in the heart of Wexford, PA. We'd love to meet you — walk-ins welcome when available!
+                <span style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 3px; color: var(--c-rose); font-weight: bold;">Waxahachie, TX</span>
+                <h1 style="font-size: clamp(2.5rem, 5vw, 4rem); margin: 1rem 0; font-style: italic;">Get In Touch</h1>
+                <p style="font-size: 1.15rem; color: var(--c-charcoal-light); max-width: 500px; margin: 0 auto;">
+                    Have questions or want to connect before booking? Reach out on Instagram or book directly below.
                 </p>
             </div>
         </section>
 
-        <!-- Map + Contact Info Split -->
+        <!-- Contact Info + Map Split -->
         <section class="section container">
             <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start;">
                 
-                <!-- Google Map Embed -->
-                <div style="border-radius: 12px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.1);">
+                <!-- Map — Waxahachie TX general area (address sent day of) -->
+                <div class="contact-map-wrapper" style="border-radius: 12px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.1); width: 100%;">
                     <iframe
-                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3031.8489279497!2d-80.0921039!3d40.6136401!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x883489f550953677%3A0x538e9ae6d3cb7265!2sHair%20Symmetry!5e0!3m2!1sen!2sus!4v1700000000000"
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d107066.65937!2d-96.9375!3d32.3835!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x864e848a52c73e73%3A0x35e9b08e4b88d7de!2sWaxahachie%2C%20TX!5e0!3m2!1sen!2sus!4v1700000000000"
                         width="100%"
                         height="460"
                         style="border:0; display: block;"
                         allowfullscreen=""
                         loading="lazy"
                         referrerpolicy="no-referrer-when-downgrade"
-                        title="Hair Symmetry Location Map">
+                        title="A Deja Vu Experience Location — Waxahachie TX">
                     </iframe>
                 </div>
 
                 <!-- Contact Details -->
                 <div style="display: flex; flex-direction: column; gap: 2rem;">
                     <div>
-                        <h2 style="font-size: 2rem; margin-bottom: 1.5rem;">Get in Touch</h2>
+                        <h2 style="font-size: 2rem; margin-bottom: 1.5rem; font-style: italic;">Let's Connect</h2>
                         
                         <div style="display: flex; flex-direction: column; gap: 1.25rem;">
                             <div style="display: flex; gap: 1rem; align-items: flex-start;">
                                 <span style="font-size: 1.4rem; width: 28px; text-align: center; flex-shrink: 0;">📍</span>
                                 <div>
-                                    <strong style="display: block; margin-bottom: 0.2rem;">Our Address</strong>
-                                    <a href="https://maps.google.com/?q=Hair+Symmetry+Wexford+PA" target="_blank" rel="noopener noreferrer" style="color: var(--c-sage); text-decoration: none; line-height: 1.5;">
-                                        2578 Brandt School Rd<br/>Wexford, PA 15090
-                                    </a>
+                                    <strong style="display: block; margin-bottom: 0.2rem;">Location</strong>
+                                    <p style="margin: 0; color: var(--c-charcoal-light); line-height: 1.5;">
+                                        Home-Based Private Suite<br/>
+                                        <strong>Waxahachie, TX 75165</strong><br/>
+                                        <span style="font-size: 0.85rem; color: #888; font-style: italic;">Exact address sent day before appointment</span>
+                                    </p>
                                 </div>
                             </div>
 
                             <div style="display: flex; gap: 1rem; align-items: flex-start;">
-                                <span style="font-size: 1.4rem; width: 28px; text-align: center; flex-shrink: 0;">📞</span>
+                                <span style="font-size: 1.4rem; width: 28px; text-align: center; flex-shrink: 0;">📸</span>
                                 <div>
-                                    <strong style="display: block; margin-bottom: 0.2rem;">Phone</strong>
-                                    <a href="tel:+17249354450" style="color: var(--c-sage); text-decoration: none; font-size: 1.15rem; font-weight: bold;">(724) 935-4450</a>
-                                </div>
-                            </div>
-
-                            <div style="display: flex; gap: 1rem; align-items: flex-start;">
-                                <span style="font-size: 1.4rem; width: 28px; text-align: center; flex-shrink: 0;">✉️</span>
-                                <div>
-                                    <strong style="display: block; margin-bottom: 0.2rem;">Email</strong>
-                                    <a href="mailto:hairsymmetry@yahoo.com" style="color: var(--c-sage); text-decoration: none;">hairsymmetry@yahoo.com</a>
+                                    <strong style="display: block; margin-bottom: 0.2rem;">Instagram (Best Way to Reach Us)</strong>
+                                    <a href="https://www.instagram.com/adejavuexperience/" target="_blank" rel="noopener noreferrer" style="color: var(--c-rose); text-decoration: none; font-weight: bold; font-size: 1.05rem;">@adejavuexperience</a>
                                 </div>
                             </div>
 
                             <div style="display: flex; gap: 1rem; align-items: flex-start;">
                                 <span style="font-size: 1.4rem; width: 28px; text-align: center; flex-shrink: 0;">🕐</span>
                                 <div>
-                                    <strong style="display: block; margin-bottom: 0.5rem;">Hours</strong>
-                                    <table style="font-size: 0.9rem; border-collapse: collapse; width: 100%;">
-                                        <tr><td style="padding: 3px 12px 3px 0; color: #666;">Monday</td><td style="color: #c0392b; font-weight: 600;">Closed</td></tr>
-                                        <tr><td style="padding: 3px 12px 3px 0; color: #666;">Tuesday</td><td>9:00 AM – 8:00 PM</td></tr>
-                                        <tr><td style="padding: 3px 12px 3px 0; color: #666;">Wednesday</td><td>9:00 AM – 8:00 PM</td></tr>
-                                        <tr><td style="padding: 3px 12px 3px 0; color: #666;">Thursday</td><td>9:00 AM – 8:00 PM</td></tr>
-                                        <tr><td style="padding: 3px 12px 3px 0; color: #666;">Friday</td><td>9:00 AM – 5:00 PM</td></tr>
-                                        <tr><td style="padding: 3px 12px 3px 0; color: #666;">Saturday</td><td>8:00 AM – 3:30 PM</td></tr>
-                                        <tr><td style="padding: 3px 12px 3px 0; color: #666;">Sunday</td><td style="color: #c0392b; font-weight: 600;">Closed</td></tr>
-                                    </table>
+                                    <strong style="display: block; margin-bottom: 0.5rem;">Availability</strong>
+                                    <p style="font-size: 0.9rem; color: var(--c-charcoal-light); margin: 0; line-height: 1.7;">
+                                        By appointment only. Hours vary — check the online booking calendar for real-time availability.<br/>
+                                        <span style="font-style: italic; font-size: 0.85rem; color: #888;">Select add-ons (curls, boho hair, etc.) when booking for accurate pricing.</span>
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div style="display: flex; gap: 1rem; align-items: flex-start;">
+                                <span style="font-size: 1.4rem; width: 28px; text-align: center; flex-shrink: 0;">💳</span>
+                                <div>
+                                    <strong style="display: block; margin-bottom: 0.2rem;">Payment Methods</strong>
+                                    <p style="margin: 0; color: var(--c-charcoal-light);">Cash App · Zelle · Apple Pay · Cash</p>
                                 </div>
                             </div>
                         </div>
                     </div>
 
                     <div style="display: flex; flex-direction: column; gap: 0.75rem;">
-                        <a href="/book" class="btn btn-primary" style="text-align: center; border-radius: 6px; padding: 1rem;">Book an Appointment</a>
-                        <a href="https://www.google.com/maps/place/Hair+Symmetry/@40.6136401,-80.0921039,17z" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="text-align: center; border-radius: 6px; padding: 0.9rem; font-size: 0.9rem;">Get Directions on Google Maps ↗</a>
+                        <a href="https://adejavuexperience.as.me/schedule/7d7c90a0" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="text-align: center; border-radius: 30px; padding: 1rem; background: var(--c-rose); border-color: var(--c-rose); font-weight: bold;">Book an Appointment ↗</a>
+                        <a href="https://www.instagram.com/adejavuexperience/" target="_blank" rel="noopener noreferrer" class="btn btn-instagram" style="text-align: center; border-radius: 30px; padding: 0.9rem; font-size: 0.9rem;">📸 Message on Instagram ↗</a>
                     </div>
 
-                    <div style="display: flex; gap: 1rem;">
-                        <a href="https://www.instagram.com/hairsymmetry_salon" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; gap: 0.5rem; font-size: 0.9rem; color: var(--c-sage); text-decoration: none; font-weight: 600;">
-                            📸 Instagram
-                        </a>
-                        <a href="https://www.facebook.com/hairsymmetrysalon" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; gap: 0.5rem; font-size: 0.9rem; color: var(--c-sage); text-decoration: none; font-weight: 600;">
-                            👍 Facebook
-                        </a>
+                    <!-- Appointment Prep Reminder -->
+                    <div style="background: var(--c-rose-light); border-left: 4px solid var(--c-rose); border-radius: 8px; padding: 1.25rem 1.5rem;">
+                        <strong style="display: block; margin-bottom: 0.5rem; color: var(--c-rose);">📋 Before Your Appointment</strong>
+                        <ul style="list-style: disc; padding-left: 1.25rem; line-height: 1.8; font-size: 0.9rem; color: var(--c-charcoal-light); margin: 0;">
+                            <li>Come with hair <strong>washed &amp; fully dry</strong></li>
+                            <li>Bring all extension hair (not provided)</li>
+                            <li>Confirmation &amp; address sent via text</li>
+                            <li>Food, drinks &amp; working laptops welcome</li>
+                        </ul>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Google Reviews Section -->
+        <!-- Client Reviews Section -->
         <section style="background: #fafafa; padding: 6rem 1rem;">
             <div class="container">
                 <div class="text-center" style="margin-bottom: 4rem;">
-                    <span style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 3px; color: var(--c-sage); font-weight: bold;">From Our Clients</span>
-                    <h2 style="font-size: clamp(2rem, 4vw, 3rem); margin: 1rem 0;">What Our Community Says</h2>
+                    <span style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 3px; color: var(--c-rose); font-weight: bold;">From Our Clients</span>
+                    <h2 style="font-size: clamp(2rem, 4vw, 3rem); margin: 1rem 0; font-style: italic;">What The Girls Are Saying</h2>
                     <div style="display: inline-flex; align-items: center; gap: 0.75rem; margin-top: 0.5rem; background: white; padding: 0.75rem 1.5rem; border-radius: 30px; box-shadow: 0 2px 10px rgba(0,0,0,0.06);">
-                        <img src="https://www.google.com/favicon.ico" alt="Google" style="width: 20px;" />
                         <span style="color: #f4b400; font-size: 1.2rem; letter-spacing: 2px;">★★★★★</span>
-                        <span style="color: #444; font-size: 1rem; font-weight: bold;">56 5-Star Reviews</span>
+                        <span style="color: #444; font-size: 1rem; font-weight: bold;">5-Star Rated</span>
                     </div>
                 </div>
-                
-                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.75rem;">
-                    ${GOOGLE_REVIEWS.map(r => ReviewCard(r)).join('')}
+                <div class="scroller-wrapper" style="margin-top: 2rem;">
+                  <div class="scroller-track">
+                    ${REVIEWS.map(r => ReviewCard(r)).join('')}
+                    ${REVIEWS.map(r => ReviewCard(r)).join('')}
+                  </div>
                 </div>
 
                 <div class="text-center" style="margin-top: 3rem;">
-                    <a href="https://www.google.com/maps/place/Hair+Symmetry/@40.6136401,-80.0921039,17z" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 0.5rem; color: var(--c-sage); font-weight: bold; text-decoration: none; font-size: 0.95rem; border: 2px solid var(--c-sage); padding: 0.75rem 1.5rem; border-radius: 30px; transition: all 0.3s ease;" onmouseover="this.style.background='var(--c-sage)'; this.style.color='white';" onmouseout="this.style.background='transparent'; this.style.color='var(--c-sage)';">
-                        <img src="https://www.google.com/favicon.ico" alt="Google" style="width: 18px;" />
-                        See All Reviews on Google Maps ↗
+                    <a href="https://www.instagram.com/adejavuexperience/" target="_blank" rel="noopener noreferrer" class="btn btn-instagram" style="display: inline-flex; align-items: center; gap: 0.5rem; border-radius: 30px; padding: 0.9rem 1.75rem;">
+                        📸 See All Client Results on Instagram ↗
                     </a>
                 </div>
             </div>

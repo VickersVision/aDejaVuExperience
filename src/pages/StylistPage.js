@@ -18,7 +18,7 @@ export function StylistPage({ slug }) {
           <div class="stylist-hero-content pl-4" style="padding-left: var(--sp-4);">
             <h1>Meet ${stylistData.name}, ${stylistData.role}</h1>
             <p style="font-size: 1.15rem; color: var(--c-charcoal); font-style: italic; max-width: 600px; margin: 0 0 1rem 0; border-left: 4px solid var(--c-sage); padding-left: 1rem; text-align: left;">
-              ${stylistData.name} is a premier ${stylistData.role.toLowerCase()} in Wexford, PA, specializing in ${stylistData.specialties}. Discover their portfolio and book your next transformation.
+              ${stylistData.name} is a premier ${stylistData.role.toLowerCase()} based in Waxahachie, TX, specializing in ${stylistData.specialties}. Discover her portfolio and book your next transformation.
             </p>
             <p class="text-large mb-4">${stylistData.bio}</p>
             <div class="micro-stats d-flex gap-4 mb-4" style="display:flex; gap: var(--sp-4); margin-bottom: var(--sp-4);">
@@ -33,7 +33,24 @@ export function StylistPage({ slug }) {
                 </div>
               </div>
             </div>
-            <a href="/book" class="btn btn-primary mt-2">Book with ${stylistData.name}</a>
+            <div style="display: flex; gap: 1rem; align-items: center; margin-top: 1.5rem; flex-wrap: wrap;">
+              <a href="/book" class="btn btn-primary">Book with ${stylistData.name}</a>
+              <button onclick="if(navigator.share) { navigator.share({title: 'Book ${stylistData.name} at A Deja Vu Experience', url: window.location.href}).catch(console.error); } else { navigator.clipboard.writeText(window.location.href); alert('Link copied to clipboard!'); }" class="btn btn-outline" style="border-radius: 50px; padding: 0.8rem 1.5rem; display: flex; align-items: center; gap: 0.5rem; font-weight: bold; font-size: 0.95rem; cursor: pointer; transition: all 0.2s;">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg>
+                  Share Profile
+              </button>
+              <button onclick="document.getElementById('stylist-review-modal').style.display='flex'" class="btn" style="background: #4285F4; color: white; border: none; border-radius: 50px; padding: 0.8rem 1.5rem; display: flex; align-items: center; gap: 0.5rem; font-weight: bold; font-size: 0.95rem; cursor: pointer; transition: transform 0.2s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                  ⭐ Review ${stylistData.name}
+              </button>
+              
+              <div style="display: flex; flex-direction: column; justify-content: center; margin-left: 0.5rem; border-left: 2px solid var(--c-border); padding-left: 1.5rem;">
+                 <div style="display: flex; align-items: center; gap: 4px;">
+                    <span style="color: #f4b400; font-size: 1.25rem; letter-spacing: 1px;">★★★★★</span>
+                    <span style="font-weight: 800; color: var(--c-charcoal); font-size: 1.1rem; margin-left: 0.2rem;">5.0</span>
+                 </div>
+                 <span style="font-size: 0.8rem; color: #777; font-weight: 500; text-transform: uppercase; letter-spacing: 1px;">Google Reviews</span>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -91,39 +108,51 @@ export function StylistPage({ slug }) {
         </div>
       </section>
 
-      <!-- 4. Stylist Dedicated Review CTA -->
-      <section class="container" style="margin-bottom: 6rem;">
-        <div style="background: white; border: 1px solid var(--c-border); padding: 2.5rem 3rem; border-radius: var(--radius-lg); text-align: center; box-shadow: var(--shadow-sm); max-width: 800px; margin: 0 auto;">
-          <h3 style="color: var(--c-charcoal); margin-bottom: 0.5rem; font-size: 1.6rem;">Did ${stylistData.name} do an amazing job?</h3>
-          <p style="color: #666; margin: 0 auto 1.5rem; max-width: 500px; font-size: 1rem;">Help ${stylistData.name} build their portfolio by leaving a 5-star review on Google!</p>
-          <button onclick="document.getElementById('stylist-review-modal').style.display='flex'" class="btn" style="background: #4285F4; color: white; border: none; font-weight: bold; padding: 1rem 2rem; border-radius: 50px; cursor: pointer; font-size: 1.1rem; transition: transform 0.2s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">⭐ Review ${stylistData.name}</button>
-        </div>
-      </section>
-
       <!-- Dynamic Review Modal for Specific Stylist -->
       <div id="stylist-review-modal" style="display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.6); z-index: 9999; align-items: center; justify-content: center; backdrop-filter: blur(4px);">
-          <div style="background: white; border-radius: 16px; padding: 2.5rem; max-width: 450px; width: 90%; text-align: center; box-shadow: 0 10px 40px rgba(0,0,0,0.2); position: relative;">
+          <div style="background: white; border-radius: 16px; padding: 2.5rem; max-width: 500px; width: 90%; text-align: left; box-shadow: 0 10px 40px rgba(0,0,0,0.2); position: relative; max-height: 90vh; overflow-y: auto;">
               <button onclick="document.getElementById('stylist-review-modal').style.display='none'" style="position: absolute; top: 1rem; right: 1rem; background: none; border: none; font-size: 1.5rem; cursor: pointer; color: #888;">&times;</button>
               
-              <div style="width: 70px; height: 70px; border-radius: 50%; overflow: hidden; margin: 0 auto 1rem; border: 3px solid var(--c-sage-light);">
-                 <img src="${stylistData.img}" alt="${stylistData.name}" style="width: 100%; height: 100%; object-fit: cover;" />
+              <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+                <div style="width: 60px; height: 60px; border-radius: 50%; overflow: hidden; border: 2px solid var(--c-sage-light); flex-shrink: 0;">
+                   <img src="${stylistData.img}" alt="${stylistData.name}" style="width: 100%; height: 100%; object-fit: cover;" />
+                </div>
+                <div>
+                   <h3 style="margin: 0; color: var(--c-charcoal); font-size: 1.4rem;">Review ${stylistData.name}</h3>
+                   <span style="color: #f4b400; font-size: 1rem; letter-spacing: 1px;">★★★★★</span>
+                </div>
               </div>
 
-              <h3 style="margin-bottom: 0.5rem; color: var(--c-charcoal);">Review ${stylistData.name}</h3>
-              <p style="color: #666; font-size: 0.95rem; margin-bottom: 1.5rem;">Your review makes a massive difference in an artist's career.</p>
-              
-              <div style="background: #fdfbf7; padding: 1rem; border-radius: 12px; margin-bottom: 1.5rem; border: 1px dashed var(--c-sage);">
-                  <p style="font-weight: bold; color: var(--c-sage); margin: 0 0 0.5rem 0; font-size: 1.05rem;">Pro-Tip for your Review:</p>
-                  <p style="font-size: 0.85rem; color: #555; margin: 0;">Be sure to mention <strong style="color:var(--c-charcoal);">${stylistData.name}</strong> and the <strong style="color:var(--c-charcoal);">Specific Service</strong> you received in the review (like "Balayage") to help their ranking!</p>
+              <div style="background: #fdfbf7; padding: 1rem; border-radius: 12px; margin-bottom: 1.5rem; border: 1px solid #eee;">
+                  <label for="review-service-select" style="font-weight: bold; color: var(--c-charcoal); display: block; margin-bottom: 0.5rem; font-size: 0.9rem;">1. What service did you receive?</label>
+                  <select id="review-service-select" onchange="document.getElementById('generated-review-text').value = 'I just had an amazing appointment with ${stylistData.name} at A Deja Vu Experience! She gave me a fantastic ' + this.value + ' and I couldn\\'t be happier with the results. Highly recommend booking with her!'" style="width: 100%; padding: 0.8rem; border: 1px solid #ccc; border-radius: 6px; margin-bottom: 1rem; font-size: 1rem; background: white;">
+                      <option value="Haircut & Style">Haircut & Style</option>
+                      <option value="Balayage">Balayage</option>
+                      <option value="Highlight">Highlight / Color</option>
+                      <option value="Extensions">Extensions</option>
+                      <option value="treatment">Treatment</option>
+                  </select>
+
+                  <label style="font-weight: bold; color: var(--c-charcoal); display: block; margin-bottom: 0.5rem; font-size: 0.9rem;">2. Copy your 5-Star Review:</label>
+                  <textarea id="generated-review-text" rows="4" style="width: 100%; padding: 0.8rem; border: 1px solid #ccc; border-radius: 6px; font-family: inherit; font-size: 0.95rem; line-height: 1.5; resize: none; margin-bottom: 0.5rem;">I just had an amazing appointment with ${stylistData.name} at A Deja Vu Experience! She gave me a fantastic Haircut & Style and I couldn't be happier with the results. Highly recommend booking with her!</textarea>
+                  
+                  <button onclick="navigator.clipboard.writeText(document.getElementById('generated-review-text').value); const btn = this; const originalText = btn.innerHTML; btn.innerHTML = '✓ Copied!'; btn.style.background = 'var(--c-sage)'; btn.style.color='white'; setTimeout(() => { btn.innerHTML = originalText; btn.style.background = '#eef3ef'; btn.style.color='var(--c-sage)'; }, 2000);" style="width: 100%; padding: 0.75rem; border: none; border-radius: 6px; background: #eef3ef; color: var(--c-sage); font-weight: bold; cursor: pointer; transition: all 0.2s;">
+                      📋 Copy Review to Clipboard
+                  </button>
               </div>
 
-              <div style="background: #f8f9fa; padding: 1rem; border-radius: 12px; margin-bottom: 1.5rem; display: inline-block;">
-                  <!-- QR code targeting Google Review -->
-                  <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://g.page/r/HairSymmetryWexford/review" alt="Scan to Review ${stylistData.name}" style="width: 150px; height: 150px; display: block; margin: 0 auto; border-radius: 8px; border: 1px solid #ddd;" />
-                  <span style="font-size: 0.8rem; color: #888; display: block; margin-top: 0.5rem; font-weight: 500;">Scan to open on phone</span>
+              <div style="display: flex; gap: 1rem; align-items: center; background: #f8f9fa; padding: 1rem; border-radius: 12px; margin-bottom: 1.5rem;">
+                  <!-- QR code targeting Google Maps Shortlink -->
+                  <img src="https://api.qrserver.com/v1/create-qr-code/?size=100x100&data=${encodeURIComponent('https://maps.app.goo.gl/N7zJcmP5HxvQnicFA')}" alt="Scan to Review ${stylistData.name}" style="width: 80px; height: 80px; display: block; border-radius: 8px; border: 1px solid #ddd; flex-shrink: 0;" />
+                  <div style="font-size: 0.85rem; color: #666; line-height: 1.4;">
+                      <strong style="color: var(--c-charcoal); display: block; margin-bottom: 0.25rem;">Scan with your phone</strong>
+                      Use your camera to open the Google Maps review page directly on your mobile device.
+                  </div>
               </div>
 
-              <a href="https://g.page/r/HairSymmetryWexford/review" target="_blank" onclick="document.getElementById('stylist-review-modal').style.display='none'" class="btn" style="display: block; width: 100%; border-radius: 30px; font-weight: bold; font-size: 1.1rem; padding: 1rem; background: #4285F4; color: white; text-decoration: none;">Leave 5-Stars on Google</a>
+              <a href="https://maps.app.goo.gl/N7zJcmP5HxvQnicFA" target="_blank" onclick="document.getElementById('stylist-review-modal').style.display='none'" class="btn" style="display: block; width: 100%; text-align: center; border-radius: 30px; font-weight: bold; font-size: 1.1rem; padding: 1rem; background: #4285F4; color: white; text-decoration: none; transition: transform 0.2s;" onmouseover="this.style.transform='scale(1.02)'" onmouseout="this.style.transform='scale(1)'">
+                  Open Google to Paste Review
+              </a>
           </div>
       </div>
     </div>

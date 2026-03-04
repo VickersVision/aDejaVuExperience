@@ -1,421 +1,253 @@
-// Centralized Database for Hair Symmetry
+// Centralized Database for A Deja Vu Experience
+// Owner: Adayshia | Waxahachie, TX | Home-Based Private Suite
 
 export const TEAM = [
     {
-        id: 'debby',
-        name: 'Debby',
-        role: 'Hair Stylist & Owner',
-        experience: '38 Years',
-        specialties: 'Highlights',
-        bio: 'Debby has owned the salon for 38 years. Family is the most important thing to her, and when you join Hair Symmetry you are family. She specializes in highlights and will make sure you leave looking natural and beautiful.',
-        img: '/images/team/debby.jpg',
-        portfolio: ['/images/portfolio/highlights-result.jpg', '/images/services/haircut-and-style.jpg']
-    },
-    {
-        id: 'cathy',
-        name: 'Cathy',
-        role: 'Hair Stylist',
-        experience: '30+ Years',
-        specialties: 'Keratin Treatments, Extensions, Color',
-        bio: 'Cathy is one of our most experienced stylists. As an expert in the field, Cathy strives to bring knowledge to her clients with an ongoing education from Keratin treatments to extensions and color.',
-        img: '/images/team/cathy.jpg',
-        portfolio: ['/images/portfolio/keratin-extensions-result.jpg', '/images/services/hair-coloring.jpg']
-    },
-    {
-        id: 'briana',
-        name: 'Briana',
-        role: 'Hair Stylist',
-        experience: '3+ Years',
-        specialties: 'Color, Haircuts',
-        bio: 'I love creating beautiful color and fresh haircuts tailored to each client. I’m always expanding my skills and learning new techniques to ensure my clients leave loving their results every time.',
-        img: '/images/team/briana.jpg',
-        portfolio: ['/images/services/hair-coloring.jpg', '/images/services/haircut-and-style.jpg']
-    },
-    {
-        id: 'jen',
-        name: 'Jen',
-        role: 'Hair Stylist',
-        experience: '20+ Years',
-        specialties: 'Exciting Colors',
-        bio: 'Jen has been with us for over 20 years and delivers stunning work. She stays educated on the latest trends and loves to explore new and exciting colors for both men and women.',
-        img: '/images/team/jen.jpg',
-        portfolio: ['/images/services/hair-coloring.jpg', '/images/portfolio/highlights-result.jpg']
-    },
-    {
-        id: 'adrienne',
-        name: 'Adrienne',
-        role: 'Hair Stylist',
-        experience: '17 Years',
-        specialties: 'Custom Women\'s Cuts and Colors',
-        bio: 'Adrienne specializes in Custom Women\'s cuts and colors. She loves art, the beach, is a real foodie and has served in the US navy.',
-        img: '/images/team/adrienne.jpg',
-        portfolio: ['/images/services/haircut-and-style.jpg', '/images/services/hair-coloring.jpg']
-    },
-    {
-        id: 'becky',
-        name: 'Becky',
-        role: 'Nail Technician',
-        experience: '20+ Years',
-        specialties: 'Pedicures, Gel Manicures',
-        bio: 'Becky is our nail technician and has been with us for over 20 years. She specializes in pedicures and loves getting creative with gel manicures.',
-        img: '/images/team/becky.jpg',
-        portfolio: ['/images/services/nails.jpg', '/images/services/lashes-and-brows.jpg']
-    },
-    {
-        id: 'angela',
-        name: 'Angela',
-        role: 'Hair Stylist',
-        experience: '22 Years',
-        specialties: 'Color, Highlighting, Perfect Cuts',
-        bio: 'I recently moved back to Pittsburgh after spending 10 years in Arkansas. I’ve been a licensed cosmetologist since 2002. I love meeting new people and helping every client feel confident, refreshed, and amazing when they leave my chair.',
-        img: '/images/team/angela.jpg',
-        portfolio: ['/images/portfolio/highlights-result.jpg', '/images/services/haircut-and-style.jpg']
-    },
-    {
-        id: 'miranda',
-        name: 'Miranda',
-        role: 'Hair Stylist',
-        experience: '7+ Years',
-        specialties: 'Long Layered Cuts, Men\'s Cuts, Blonding, Balayage',
-        bio: 'I specialize in long, layered haircuts, men’s cuts, and blonding services such as highlights and balayage, along with color services and eyebrow waxing. My goal is to create a style that highlights your natural beauty while providing a relaxing and uplifting experience.',
-        img: '/images/team/miranda.jpg',
-        portfolio: ['/images/portfolio/keratin-extensions-result.jpg', '/images/portfolio/highlights-result.jpg']
+        id: 'adayshia',
+        name: 'Adayshia',
+        role: 'Master Stylist & Owner',
+        experience: '10+ Years',
+        specialties: 'Sew Ins, Knotless Braids, Quick Weaves, Sleek Styles, Wigs, Tape Ins',
+        bio: 'Hey beautiful – I\'m so glad you\'re here! I\'m Adayshia, the hands and heart behind A Deja Vu Experience. Whether you\'re a first-time client or a returning beauty, I want to welcome you to a space where professionalism meets creativity, and where every look is crafted with care. I\'ve been in the hair industry for 10 years now, and I still fall in love with it every day. From protective styling to high-glam installs, I specialize in looks that are not only beautiful but also tailored to your lifestyle, hair health, and personal vibe.',
+        img: '/images/team/adayshia.jpg',
+        portfolio: ['/images/portfolio/sew-in.jpg', '/images/portfolio/knotless-braids.jpg', '/images/portfolio/quick-weave.jpg']
     }
 ];
 
 export const SERVICES = [
     {
-        id: 'haircut-and-style',
-        name: 'Haircut & Style',
-        subtitle: 'Vibrant, dimension-rich results tailored perfectly to your lifestyle.',
-        description: 'Our experienced stylists go above and beyond to provide a relaxing atmosphere while delivering cutting edge styles and colors.',
-        img: '/images/services/haircut-and-style.jpg',
+        id: 'sew-ins',
+        name: 'Sew Ins',
+        subtitle: 'Flawless installs tailored to your lifestyle and hair health.',
+        description: 'Protective and glamorous, a sew-in weave is one of the most versatile styles available. Whether you want natural fullness, added length, or a completely new look, Adayshia crafts each install with precision and care to protect your natural hair.',
+        img: '/images/services/sew-ins.jpg',
         extraContent: {
-            title: 'Donate your hair - Wigs for Kids',
-            body: 'When a child loses their hair, they don’t just suffer physically. They experience a great emotional pain from the extreme change in their appearance. Losing their hair can significantly harm their self-image and self-esteem.\n\nWhen you donate hair at Hair Symmetry for wigs to Wigs for Kids, you’re helping a child receive more than just a quick fix. Because their hair replacement systems are hand made to custom fit the recipient and looks and feels like a real growing head of hair, they won’t come off when a child is being active and being themselves. Our goal is to give each child the ability to look themselves and live their life with a smile and confidence.',
-            link: 'Learn More About Wigs For Kids'
+            title: 'Why Choose a Sew-In?',
+            body: 'Sew-in weaves are one of the most protective styles you can choose. They keep your natural hair tucked away, reducing manipulation and breakage while allowing you to achieve virtually any look. With proper installation and aftercare, a sew-in can last 6-8 weeks.\n\nAt A Deja Vu Experience, every sew-in begins with a thorough consultation to assess your hair health and natural texture. Hair must be washed and completely dry before your appointment. Please note: hair extensions are not provided and must be purchased separately.',
+            link: 'Book Your Sew-In Consultation'
         },
         pricing: [
             {
-                name: 'Shampoo & Blowdry',
-                price: '$35 and up',
-                slug: 'shampoo-blowdry',
-                duration: '45 Minutes',
-                details: 'A thorough, relaxing cleanse followed by a professional blowout tailored to your hair type. We use premium hydration products to ensure a sleek, bouncy, and enduring finish.',
-                bestPractice: 'Ideal for weekly maintenance or preparing for an important meeting. Regular blow-dry treatments can actually train your hair to hold volume longer between washes.'
+                name: 'Partial Sew In',
+                price: '$150',
+                slug: 'partial-sew-in',
+                duration: '2 Hours',
+                details: 'A partial sew-in adds volume and length to specific sections of your hair while leaving some natural hair out for a blended, seamless finish. Perfect for a natural-looking enhancement.',
+                bestPractice: 'Come with hair washed and completely dry. Hair extensions are not provided — purchase ahead of time. Your leave-out should be moisturized and heat-prepped for best blending results.'
             },
             {
-                name: 'Conditioner & Blowdry',
-                price: '$40 and up',
-                slug: 'conditioner-blowdry',
-                duration: '60 Minutes',
-                details: 'Includes an extended scalp massage and the application of a deep-penetrating conditioning mask. This service concludes with our signature polished blowout.',
-                bestPractice: 'We highly recommend this for clients with color-treated or brittle hair. The deep conditioning step adds critical moisture back into the cuticle before applying heat.'
+                name: 'Full Sew In (No Leave Out)',
+                price: '$200',
+                slug: 'full-sew-in',
+                duration: '3 Hours',
+                details: 'A full sew-in with no leave-out provides total coverage and maximum versatility. A closure or frontal is used to mimic a natural hairline, giving you a flawless, wig-like finish.',
+                bestPractice: 'Purchase your bundles and closure/frontal ahead of time. Arrive with hair washed and fully dried. Regular maintenance and oiling of your scalp will keep your natural hair healthy throughout the install.'
             },
             {
-                name: 'Special Occasion Styling',
-                price: '$55 and up',
-                slug: 'special-occasion-styling',
-                duration: '60 - 90 Minutes',
-                details: 'From intricate updos to cascading vintage waves, our stylists architect the perfect look for weddings, proms, or galas using high-hold, flexible products.',
-                bestPractice: 'Please arrive with clean, dry hair ("day-old" hair often holds styling best). We recommend booking a trial run 2-4 weeks prior to major events like weddings.'
-            },
-            {
-                name: 'Women\'s Cut',
-                price: '$50 and up',
-                slug: 'womens-cut',
-                duration: '60 Minutes',
-                details: 'A precision haircut tailored specifically to your face shape, hair density, and lifestyle. Includes a luxury shampoo experience and a full blowout to style the final look.',
-                bestPractice: 'To maintain the structural integrity and shape of your style, we recommend returning every 6-8 weeks for a reshape, or 4-6 weeks if maintaining a blunt bob or pixie.'
+                name: 'Vixen Sew In',
+                price: '$225',
+                slug: 'vixen-sew-in',
+                duration: '3 Hours 30 Minutes',
+                details: 'The Vixen sew-in uses a unique four-section braiding pattern that allows you to wear your hair in four different ways — ponytails, parts, side styles, and more. Incredibly versatile and protective.',
+                bestPractice: 'The Vixen technique takes additional time and skill. Come prepared with 3+ bundles depending on length. This style allows maximum styling versatility but requires careful daily maintenance.'
             }
         ]
     },
     {
-        id: 'hair-coloring',
-        name: 'Hair Coloring',
-        subtitle: 'From the subtlest hint of color to head-turning, multi-dimensional techniques.',
-        description: 'Achieving the hair color that you want requires a skilled stylist and knowledge of exactly what you would like. Hair Symmetry stylists are color specialists. We deliver the know-how and talent to help you love your look.',
-        img: '/images/services/hair-coloring.jpg',
+        id: 'quick-weaves',
+        name: 'Quick Weaves',
+        subtitle: 'Signature looks delivered with speed and style.',
+        description: 'Quick weaves are a fast, affordable way to achieve a full, glamorous look. At A Deja Vu Experience, each quick weave is crafted with attention to blending, density, and your personal style — from straight and sleek to curly and voluminous.',
+        img: '/images/services/quick-weaves.jpg',
         pricing: [
             {
-                name: 'First Time Color',
-                price: '$55 & Up',
-                slug: 'first-time-color',
-                duration: '90 - 120 Minutes',
-                details: 'For first time color, Hair Symmetry requires a dedicated consultation, so that we have a full understanding of the look that you would like to achieve. We discuss your hair history and patch-test formulas.',
-                bestPractice: 'Always bring reference photos. Understanding what you *don\'t* want is just as important as knowing what you *do* want. We recommend avoiding washing your hair 24 hours prior to the appointment.'
-            },
-            {
-                name: 'Permanent Hair Color',
-                price: '$65 & Up',
-                slug: 'permanent-hair-color',
-                duration: '90 - 120 Minutes',
-                details: 'Color brings even the dullest, most lifeless hair back to life. From the subtlest hint of color to head-turning, multi-dimensional techniques, we deliver total grey coverage and rich, enduring tones.',
-                bestPractice: 'To prevent premature fading, switch to a sulfate-free, color-safe shampoo immediately. We advise touch-ups every 4-6 weeks to manage root growth flawlessly.'
-            },
-            {
-                name: 'Balayage',
-                price: '$95 & Up',
-                slug: 'balayage',
-                duration: '150 - 180 Minutes',
-                details: 'Balayage is a French word meaning "to sweep". It gives the hair depth and plays off of your natural color. Our stylists will give you sun-kissed painted highlights for a more natural look and a soft grow out.',
-                bestPractice: 'Balayage is incredibly low-maintenance. A gloss or toner appointment every 8 weeks keeps the painted tones vibrant, while the actual lightening technique only needs touching up 2-3 times a year.'
-            },
-            {
-                name: 'Highlights (full or partial)',
-                price: '$85 & Up',
-                slug: 'highlights',
-                duration: '120 - 180 Minutes',
-                details: 'Whether you are interested in full highlights for maximum brightness or partial foils to frame your face, we work with your particular hair color and style to make sure your hair looks radiant.',
-                bestPractice: 'We highly suggest pairing this with an Olaplex treatment to maintain the structural bonds of your hair while lifting. Purple shampoo at home is essential for maintaining cool, bright blondes.'
-            },
-            {
-                name: 'Dimensional Hair Color',
-                price: '$85 & Up',
-                slug: 'dimensional-color',
-                duration: '120 - 150 Minutes',
-                details: 'If modern and edgy is the style that you are seeking, this look is for you. Whether it\'s a subdued hint of color underneath or a bold streak of color on top, we will give you that exciting look.',
-                bestPractice: 'Vivid and dimensional colors require specialized care. Washing in cool water and minimizing heat styling will drastically prolong the life of creative, dimensional tones.'
-            },
-            {
-                name: 'Keratin Treatments',
-                price: '$150 and up',
-                slug: 'keratin-treatments',
-                duration: '120 - 180 Minutes',
-                details: 'If you want to cut your blow-dry time in half and have smooth, shiny hair, Global Keratin treatments are perfect for you. This treatment works by infusing vital proteins directly into each strand of your hair.',
-                bestPractice: 'Do not wash, tie back, or tuck your hair behind your ears for 48 hours post-treatment. Using a sodium-chloride-free shampoo is absolutely critical to prevent stripping the Keratin.'
-            },
-            {
-                name: 'Extensions',
-                price: 'Consultation Required',
-                slug: 'extensions',
-                duration: '120 - 240+ Minutes',
-                details: 'From highlighted to natural or just a few fantasy colors, we offer you only the highest quality, all natural extensions from Babe Extensions. We precisely color match and blend them seamlessly into your natural length.',
-                bestPractice: 'Extensions are an investment. You must brush them daily from the ends upward, braid them loosely before sleeping, and return every 6-8 weeks for move-up maintenance.'
-            }
-        ]
-    },
-    {
-        id: 'nails',
-        name: 'Nails',
-        subtitle: 'Make your hands look as good as they feel.',
-        description: 'Need a quick escape? Clean and simple, our nail services make your hands look as good as they feel. We start with a bubbling soak to soften your skin, hydrate your hands with our Farmhouse Fresh Products, and finish with precision polish.',
-        img: '/images/services/nails.jpg',
-        pricing: [
-            {
-                name: 'Spa Manicure',
-                price: '$30',
-                slug: 'spa-manicure',
-                duration: '45 Minutes',
-                details: 'We start with a bubbling soak to soften your skin, hydrate your hands with our Farmhouse Fresh Products, perfect your cuticles, and use OPI/Emma Polish for an amazing finish and polished look.',
-                bestPractice: 'Applying cuticle oil nightly and wearing gloves while doing dishes will significantly extend the life of your traditional polish manicure.'
-            },
-            {
-                name: 'French Manicure',
-                price: '$35',
-                slug: 'french-manicure',
-                duration: '50 Minutes',
-                details: 'Clean and simple, a French Manicure makes your hands look as good as they feel. We finish the tips with a crisp, classic white and top it with a high-gloss sealant.',
-                bestPractice: 'The crisp white tips can sometimes yellow if exposed to certain sunscreens, tanning lotions, or harsh cleaning chemicals. A quick top-coat reapplication mid-week keeps them pristine.'
-            },
-            {
-                name: 'Dip Manicure',
+                name: 'Bombshell Curls',
                 price: '$45',
-                slug: 'dip-manicure',
-                duration: '60 Minutes',
-                details: 'A dip manicure is a great option for anyone that needs extreme durability added to their natural nail. The powder-coated application resists chipping far longer than traditional polish.',
-                bestPractice: 'Because of its strength, do not attempt to peel or pry a dip manicure off yourself. It requires professional soaking removal to prevent damage to the nail bed.'
+                slug: 'bombshell-curls',
+                duration: '40 Minutes',
+                details: 'Adayshia\'s signature curl look with light to heavy layers, trim included for a sleek and voluminous finish. This is the look that defines the Deja Vu Experience.',
+                bestPractice: 'Great for events, photoshoots, or when you want a full, glamorous look fast. Results are stunning — come ready to slay!'
             },
             {
-                name: 'Gel Manicure',
-                price: '$37',
-                slug: 'gel-manicure',
-                duration: '60 Minutes',
-                details: 'Are you looking for a long lasting polish with high shine that lasts for 2-3 weeks, is smudge-proof, and instantly dry? Treat yourself to our gel manicure with relaxing and hydrating hand massage.',
-                bestPractice: 'Gel requires a gentle, professional removal process. Returning every 2-3 weeks for a fresh set ensures your natural nails stay healthy and breathe correctly.'
+                name: 'Pin Curls',
+                price: '$50',
+                slug: 'pin-curls',
+                duration: '1 Hour',
+                details: 'Book for a fresh curl and pin up for longevity. Perfect for the day of photoshoots, birthday celebrations, events, and more. Please bring your own pins!',
+                bestPractice: 'Ideal for special occasions. Curls are set and pinned for maximum hold throughout the day/night. Makes your look last beautifully for any event.'
             },
             {
-                name: 'Dazzle Dry Manicure',
-                price: '$40',
-                slug: 'dazzle-dry-manicure',
-                duration: '45 Minutes',
-                details: 'Our Dazzle Dry Manicure gives you a smooth, glossy finish that dries incredibly fast and holds up beautifully. It’s perfect for anyone who wants clean, polished nails without waiting around.',
-                bestPractice: 'Dazzle Dry is a unique, non-toxic system. We recommend it highly for clients who want the longevity of gel without the required UV light curing process.'
+                name: 'Traditional Quick Weave',
+                price: '$125',
+                slug: 'traditional-quick-weave',
+                duration: '1 Hour 30 Minutes',
+                details: 'Includes scalp prep & braid down, protective cap application, full or partial weave install, styling of your choice (straight, curls, layers, etc.), and a basic trim and blend for a seamless finish.',
+                bestPractice: 'Purchase your hair extensions in advance. Come with a protective style underneath. The protective cap is applied to safeguard your natural hair throughout the process.'
             },
             {
-                name: 'Pedicure',
-                price: '$47',
-                slug: 'pedicure',
-                duration: '60 Minutes',
-                details: 'Give your toes a touch-up or repair tired feet with our revitalizing foot and leg massage with organic FarmHouse Fresh products. We offer sugar scrubs, hydrating masks and sweet oils in all our pedicures.',
-                bestPractice: 'We highly suggest bringing open-toed sandals to wear home to allow traditional polish the maximum amount of time to harden securely.'
-            },
-            {
-                name: 'Dazzle Dry Pedicure',
-                price: '$57',
-                slug: 'dazzle-dry-pedicure',
-                duration: '60 Minutes',
-                details: 'Our Dazzle Dry Pedicure delivers a high-shine finish that sets fast, helping you get back to your day without worrying about smudges or bringing open-toed shoes in the winter.',
-                bestPractice: 'Ideal for winter months when you need to put closed-toed shoes or boots back on immediately after your service.'
+                name: 'Blunt Cut Bob Quick Weave',
+                price: '$100',
+                slug: 'blunt-cut-bob-quick-weave',
+                duration: '2 Hours',
+                details: 'A precision cut is included. Hair should be no longer than 12 inches for the perfect bob finish. Clean lines, maximum impact.',
+                bestPractice: 'This style requires a cut, so come ready for a transformation. The blunt bob is one of the most striking, highest-impact looks — ideal for a fresh new chapter.'
             }
         ]
     },
     {
-        id: 'lashes-and-brows',
-        name: 'Lashes & Brows',
-        subtitle: 'Bring out your natural beauty with eye-popping results.',
-        description: 'Don\'t hesitate to consult our beauty experts for more information. Taking your preference into account they will offer their expertise to achieve the best result possible.',
-        img: '/images/services/lashes-and-brows.jpg',
+        id: 'knotless-braids',
+        name: 'Knotless Braids',
+        subtitle: 'Protective, painless, and picture-perfect braids.',
+        description: 'Knotless braids are a modern, tension-free take on the classic box braid. Starting with your natural hair and gradually adding extensions, they lay flatter, last longer, and put significantly less stress on your scalp and edges.',
+        img: '/images/services/knotless-braids.jpg',
         extraContent: {
-            title: 'What is a Lash lift?',
-            body: 'The lift treatment will make your natural lashes look fuller and longer by boosting and lifting each individual eyelash. The lash is curled from the base to the tip. Combine the lash lift with a tint for eye-popping results.\n\nLooking for more volume? Eyelash extensions are synthetic lashes added to your natural. It gives you length and volume. The lashes are categorized by four types classic, hybrid, volume and mega-volume.'
+            title: 'Why Knotless?',
+            body: 'Unlike traditional braids that begin with a knot, knotless braids start with your natural hair, then gradually incorporate extensions. This technique dramatically reduces tension at the root, which means less pain, less breakage, and healthier edges.\n\nKnotless braids also lay flatter against the scalp for a more natural look, last 4-8 weeks with proper care, and are incredibly versatile — wear them down, in a ponytail, bun, half-up, or any style you love. Hair extensions are not provided and must be purchased separately.'
         },
         pricing: [
             {
-                name: 'Lash Bath / Lash Tint',
-                price: '$25',
-                slug: 'lash-tint',
-                duration: '30 Minutes',
-                details: 'A semi-permanent dye applied to your natural lashes to give them the appearance of wearing mascara without the daily hassle or smudging.',
-                bestPractice: 'Avoid oil-based makeup removers around the eyes, as they rapidly break down the tint. Results typically last 3-5 weeks depending on your lash shedding cycle.'
+                name: 'Small Knotless Braids',
+                price: 'Starts at $225',
+                slug: 'small-knotless',
+                duration: '6+ Hours',
+                details: 'Fine, small-sized knotless box braids for a detailed, long-lasting look. Small braids offer maximum versatility and style longevity of 6-8 weeks.',
+                bestPractice: 'Small braids take the most time. Come with hair pre-washed, dried, and detangled. Bring snacks, drinks, and entertainment for longer sessions!'
             },
             {
-                name: 'Lash Lift / Brow Lamination',
-                price: '$50',
-                slug: 'lash-lift-lamination',
-                duration: '45 Minutes',
-                details: 'A gentle perming treatment for your lashes or brows. We restructure the hairs to lay perfectly curled upwards or brushed flawlessly into place.',
-                bestPractice: 'You absolutely must keep the treated hairs completely dry and avoid steam, sweat, or makeup for the first 24 hours to allow the bonds to permanently lock in.'
+                name: 'Medium Knotless Braids',
+                price: 'Starts at $175',
+                slug: 'medium-knotless',
+                duration: '4-5 Hours',
+                details: 'The most popular size — medium knotless braids balance volume, time, and longevity beautifully. Shoulder to mid-back length is standard.',
+                bestPractice: 'Come washed and dried. Medium braids typically last 4-6 weeks with proper nighttime care (satin bonnet or silk pillowcase) and regular scalp moisturizing.'
             },
             {
-                name: 'Lift & Tint',
-                price: '$75',
-                slug: 'lift-and-tint',
-                duration: '60 Minutes',
-                details: 'The ultimate natural eye makeover. We combine the restructuring curl of the lash lift with the bold darkening effect of the tint. No mascara required.',
-                bestPractice: 'We recommend returning every 6-8 weeks for this combo. Combine it with an activating lash serum at home to maximize the length we can lift.'
+                name: 'Large Knotless Braids',
+                price: 'Starts at $130',
+                slug: 'large-knotless',
+                duration: '2-3 Hours',
+                details: 'Bold, chunky knotless braids for a statement look. Faster to install and still completely protective for your natural hair.',
+                bestPractice: 'Large braids are great for a bold, fashion-forward look. Refresh around week 3-4 to maintain clean edges and a neat appearance.'
             },
             {
-                name: 'Classic Lash Extension',
-                price: '$120',
-                slug: 'classic-lash',
-                duration: '90 - 120 Minutes',
-                details: 'A 1:1 application where a single synthetic extension is applied to a single natural lash. This yields a beautiful, natural enhancement in length and subtle fullness.',
-                bestPractice: 'You must wash your lashes daily with a lash-safe cleanser. Oils, sleeping on your face, and picking will cause premature shedding. Book a fill every 2-3 weeks.'
-            },
-            {
-                name: 'Hybrid / Volume Lash',
-                price: '$145 - $170',
-                slug: 'volume-lash',
-                duration: '150 - 180 Minutes',
-                details: 'For dramatic fluff and density. We create hand-made fans of multiple lightweight extensions and apply them to a single natural lash to create an intensely full, dark lash line.',
-                bestPractice: 'Volume lashes hold up beautifully but require careful detangling. Gently brush them from the middle to the tips daily using a clean spoolie wand.'
-            },
-            {
-                name: 'Brow Wax & Tint',
-                price: '$50',
-                slug: 'brow-wax-tint',
-                duration: '30 Minutes',
-                details: 'Complete brow architecture. We map and wax your brows to the perfect shape for your facial structure, then tint the hairs and underlying skin for a defined, filled-in look.',
-                bestPractice: 'If you are using Retinol or Accutane, you must pause usage for at least 7 days prior to waxing to prevent lifting the skin. Tweezing between appointments will ruin the intended shape.'
+                name: 'Kid\'s Knotless Braids (age 4-6)',
+                price: '$130',
+                slug: 'kids-knotless',
+                duration: '3-4 Hours',
+                details: 'Medium-sized knotless braids from shoulder to mid-back length for children. Gentle, patient service focused on your little one\'s comfort.',
+                bestPractice: 'Come washed and dried. Hair extensions are not provided. Little ones are welcome to bring tablets, headphones, or snacks to stay comfortable during the session.'
             }
         ]
     },
     {
-        id: 'mens',
-        name: 'For Men',
-        subtitle: 'Even tough guys like pedicures.',
-        description: 'At Hair Symmetry we do not discriminate between men and women. Depending on the length and state of your hair our stylists will calculate your price. This section serves as a quick overview and easy navigation based on our male clients most favoured services.',
-        img: '/images/services/mens.jpg',
-        extraContent: {
-            title: 'What includes a pedicure?',
-            body: 'Your feet work hard every single day, yet they’re usually the first part of our self-care routine to get ignored. A regular pedicure is more than just polish, it’s a simple and effective way to keep your feet feeling clean, comfortable, and healthy. It can also help spot early signs of irritation or infection before they turn into bigger issues.\n\nAt Hair Symmetry, we focus on both relaxation and real foot care. Your service begins with a soothing coconut soak to soften the skin and help you unwind. From there, we trim and shape your nails, clean up the cuticles, and gently remove buildup to eliminate dirt and bacteria. Next, we smooth away dry skin and calluses, then treat your feet to a deeply moisturizing mask wrapped in warm towels for the ultimate comfort.\n\nTo finish, we complete your pedicure with a relaxing foot and leg massage to boost circulation and leave you feeling refreshed. Our goal is simple: you leave our chair feeling lighter, cleaner, and fully taken care of.'
-        },
+        id: 'sleek-styles',
+        name: 'Sleek Styles',
+        subtitle: 'Polished, smooth, and statement-ready looks.',
+        description: 'Sleek ponytails, buns, and blowouts — these are the styles that turn heads. Whether you\'re heading to an event, a photoshoot, or just want a clean, polished everyday look, Adayshia delivers sleek styles that last.',
+        img: '/images/services/sleek-styles.jpg',
         pricing: [
             {
-                name: 'Men\'s Pedicure',
-                price: '$47',
-                slug: 'mens-pedicure',
-                duration: '60 Minutes',
-                details: 'Total foot care focusing on callus reduction, nail health, and tension relief. Includes a deep exfoliation scrub and an extended lower leg and foot massage to boost circulation.',
-                bestPractice: 'Routine pedicures prevent painful ingrown nails and deeply cracked heels. We recommend monthly visits, especially if you work in boots or stand frequently.'
+                name: 'Sleek Ponytail',
+                price: 'Starts at $65',
+                slug: 'sleek-ponytail',
+                duration: '1 Hour 30 Minutes',
+                details: 'A polished, high-shine ponytail with a clean, laid hairline. Hair is prepped, slicked, and wrapped for a sleek, professional finish.',
+                bestPractice: 'Come with hair washed and prepped. Accessories like bows or hair jewelry are not provided but are welcome to bring. Edge control and holding spray keep this style pristine longer.'
             },
             {
-                name: 'Beard Trim',
-                price: '$7.50',
-                slug: 'beard-trim',
-                duration: '15 Minutes',
-                details: 'Expert tapering and fading of your facial hair to blend seamlessly into your haircut. We establish crisp lines on the cheeks and neck and finish with conditioning beard oil.',
-                bestPractice: 'Combining this with your regular haircut ensures your beard and hair transitions are flawlessly connected.'
-            },
-            {
-                name: 'Men\'s Cut & Style',
-                price: '$30 and up',
-                slug: 'mens-cut',
-                duration: '45 Minutes',
-                details: 'A precision haircut tailored to your head shape, hair texture, and preferred maintenance level. Includes a massaging shampoo, scalp treatment, and a styled finish using professional pomade or clay.',
-                bestPractice: 'To maintain clean lines, especially around the neck and ears, we recommend a standing appointment every 3-4 weeks.'
+                name: 'Knotless Bun',
+                price: 'Starts at $75',
+                slug: 'knotless-bun',
+                duration: '1 Hour 30 Minutes',
+                details: 'A low-tension bun style that gives a sleek, soigné look. Clean edges, smooth crown, and long-lasting hold make this perfect for any occasion.',
+                bestPractice: 'This versatile style works beautifully for weddings, professional settings, or everyday elegance. Add a hair accessory to elevate the look further.'
             }
         ]
     },
     {
-        id: 'waxing',
-        name: 'Waxing',
-        subtitle: 'Get Silky Smooth.',
-        description: 'No more shaving and razor burn. At Hair Symmetry we only use Nufree, which is kind on the skin and is safe for the entire body. Nufree also does not contain any sugar or honey and is completely vegan.',
-        img: '/images/services/waxing.jpg',
+        id: 'wigs',
+        name: 'Wigs',
+        subtitle: 'Flawless installs and custom wig units, made for you.',
+        description: 'From natural-looking lace frontals to full wigs, Adayshia provides professional wig installs that look seamless and stay secure. Whether you have a pre-made unit or want a custom build, the result will always be flawless.',
+        img: '/images/services/wigs.jpg',
         extraContent: {
-            title: 'The Safe Choice Hair Removal! What is Nufree?',
-            body: 'Nufree® is a non-wax hair removal process that will remove hair from any part of the body—virtually pain-free. Because Nufree isn’t a wax, clients won’t experience the pain, redness, or swelling that often happens with wax-based products. Scientifically tested, Nufree is a self-preserving antibacterial and antimicrobial, ensuring that it’s both safe and effective.'
+            title: 'What to Expect at Your Wig Appointment',
+            body: 'Wig appointments can vary widely depending on the type of wig and service needed. Bring your wig pre-washed and ready to style. If you need your lace to be tinted or customized, bring lace tint that matches your skin tone.\n\nFor the most natural finish, a proper wig cap and adhesive (or adhesive-free method depending on your preference) will be used. A consultation is available for clients who aren\'t sure which type of wig or install method is right for them.'
         },
         pricing: [
             {
-                name: 'Lip Wax',
-                price: '$15',
-                slug: 'lip-wax',
-                duration: '10 Minutes',
-                details: 'Quick and precise removal of fine hair above the upper lip using gentle Nufree formula.',
-                bestPractice: 'Discontinue retinol use 5 days prior to waxing to prevent skin sensitivity.'
+                name: 'Wig Install (Glue-Free / Wig Grip)',
+                price: 'Starts at $75',
+                slug: 'wig-install-gluefree',
+                duration: '1 Hour',
+                details: 'A secure, non-damaging adhesive-free wig installation using wig grips or band methods. Safe for all hair types and for those sensitive to glue.',
+                bestPractice: 'Bring your pre-made wig ready to install. This method is highly recommended for protecting your hairline and for clients who wear wigs frequently.'
             },
             {
-                name: 'Brow Wax',
-                price: '$20',
-                slug: 'brow-wax',
-                duration: '15 Minutes',
-                details: 'Shaping and cleaning up the eyebrow arch and stray hairs to perfectly frame your face.',
-                bestPractice: 'Do not tweeze between appointments to maintain your ideal, full shape.'
+                name: 'Wig Install (Adhesive / Glue)',
+                price: 'Starts at $100',
+                slug: 'wig-install-glue',
+                duration: '1 Hour 30 Minutes',
+                details: 'A professional adhesive installation for a realistic, long-lasting hold. Lace is customized, hairline is laid, and finish is flawless.',
+                bestPractice: 'Proper adhesive removal is critical — never pull or peel. Schedule a removal appointment or use a professional-grade adhesive remover to protect your natural hairline.'
             },
             {
-                name: 'Underarm Wax',
-                price: '$25',
-                slug: 'underarm-wax',
-                duration: '20 Minutes',
-                details: 'A quick and efficient hair removal process for the underarms. Waxing this area significantly reduces shadowing and stubble compared to shaving.',
-                bestPractice: 'Hair needs to be at least 1/4 inch long. Avoid wearing tight clothing immediately after the service.'
+                name: 'Custom Wig Build & Style',
+                price: 'Consultation Required',
+                slug: 'custom-wig',
+                duration: '3+ Hours',
+                details: 'A fully custom wig unit built to your specifications — density, length, color, and texture all selected and crafted by Adayshia to give you the exact look you envision.',
+                bestPractice: 'Book a consultation first to discuss hair selection, density preferences, and budget. Custom units are an investment that can last 1-2+ years with proper care.'
+            }
+        ]
+    },
+    {
+        id: 'tape-ins-clip-ins',
+        name: 'Tape Ins & Clip In Extensions',
+        subtitle: 'Effortless length and volume with zero commitment.',
+        description: 'Want length without the long-term commitment? Tape-in and clip-in extensions are the easiest way to add instant volume and length. Adayshia applies and blends extensions seamlessly for a look that\'s completely undetectable.',
+        img: '/images/services/extensions.jpg',
+        pricing: [
+            {
+                name: 'Tape-In Extension Application',
+                price: 'Starts at $125',
+                slug: 'tape-in-application',
+                duration: '2 Hours',
+                details: 'Professional tape-in extension application. Hair is sectioned, extensions are placed close to the root, and everything is blended and styled for a natural finish.',
+                bestPractice: 'Purchase your tape-in extensions ahead of time and bring them to your appointment. Avoid washing your hair for 24-48 hours after installation to allow adhesive to set properly.'
             },
             {
-                name: 'Lip & Brow Wax',
-                price: '$30',
-                slug: 'lip-brow-wax',
-                duration: '25 Minutes',
-                details: 'Combined facial waxing package covering the lip and complete eyebrow shaping for a polished look.',
-                bestPractice: 'A cooling gel will be applied afterward; avoid excessive sun exposure for 24 hours.'
+                name: 'Clip-In Extension Application & Style',
+                price: 'Starts at $50',
+                slug: 'clip-in-application',
+                duration: '1 Hour',
+                details: 'Clip-in extensions are placed and blended professionally, then styled to match your look. Great for special occasions or trying extensions before a longer-term commitment.',
+                bestPractice: 'Remove clip-in extensions before sleeping to prolong their life. Store them on a hanger or wig stand to maintain shape and prevent tangling.'
+            }
+        ]
+    },
+    {
+        id: 'kids',
+        name: 'Kids Styles',
+        subtitle: 'Gentle, fun, and beautiful styles for little ones (ages 4-9).',
+        description: 'At A Deja Vu Experience, we create a calm, comfortable environment for children. Whether it\'s neat plaits, sleek styles, or knotless braids, every little one leaves feeling confident and beautiful.',
+        img: '/images/services/kids-styles.jpg',
+        pricing: [
+            {
+                name: 'Kid\'s Plaits',
+                price: '$35',
+                slug: 'kids-plaits',
+                duration: '1 Hour',
+                details: 'Up to 8 sections of neat plaits, braids, or ponytails. Includes blow dry and gentle styling. Style lasts 5-10 days. Hair accessories are not provided.',
+                bestPractice: 'Come washed and dry. Suggest bringing a tablet or snack to keep little ones comfortable and still. $10 deposit required at booking.'
             },
             {
-                name: 'Bikini Wax',
-                price: '$40',
-                slug: 'bikini-wax',
-                duration: '30 Minutes',
-                details: 'Hair removal extending exactly to the bikini line so you are completely clean and smooth when wearing standard swimwear or undergarments.',
-                bestPractice: 'Exfoliate the area gently 48 hours before your appointment to release any trapped hairs. We recommend scheduling every 4-5 weeks.'
-            },
-            {
-                name: 'Leg (1/2) Wax',
+                name: 'Kid\'s Sleek Styles',
                 price: '$50',
-                slug: 'half-leg-wax',
-                duration: '45 Minutes',
-                details: 'Achieve perfectly smooth lower legs. We use large-format pulling techniques to rapidly cleanly remove hair from the knee down.',
-                bestPractice: 'The hair must be fully grown out (at least 3-4 weeks of growth). Exfoliate regularly between appointments to prevent ingrowns.'
+                slug: 'kids-sleek-styles',
+                duration: '1 Hour 30 Minutes',
+                details: 'A sleek ponytail, braid, or bun for your little one. Neat edges, a polished finish, and a style that\'ll last for school and special occasions.',
+                bestPractice: 'Come washed and with dry hair. $10 deposit required at booking. Perfect for school photos, birthdays, or church events.'
             }
         ]
     }
@@ -423,477 +255,281 @@ export const SERVICES = [
 
 export const PRODUCTS = [
     {
-        title: 'No. 4 Bond Maintenance Shampoo',
-        brand: 'OLAPLEX',
-        price: '$30.00',
-        img: '/images/products/olaplex-no4.jpg',
-        slug: 'olaplex-no4',
-        benefits: ['Repairs broken hair bonds with every wash', 'Moisturizes dry and damaged ends', 'Color-safe, paraben-free & vegan formula'],
-        upsellService: { id: 'hair-coloring', text: 'Protect your color investment! Ask about our Olaplex treatment add-on during your next Color or Balayage appointment.' }
+        title: 'Edge Control Extra Hold',
+        brand: 'MIELLE ORGANICS',
+        price: '$10.00',
+        img: '/images/products/edge-control.jpg',
+        slug: 'edge-control',
+        benefits: ['Maximum hold for sleek styles', 'Won\'t flake or dry out', 'Nourishes and strengthens edges'],
+        upsellService: { id: 'sleek-styles', text: 'Edge control is essential for any sleek ponytail or bun. Ask Adayshia about application techniques.' }
     },
     {
-        title: 'No. 5 Bond Maintenance Conditioner',
-        brand: 'OLAPLEX',
-        price: '$30.00',
-        img: '/images/products/olaplex-no5.jpg',
-        slug: 'olaplex-no5',
-        benefits: ['Restores moisture without weighing hair down', 'Eliminates frizz and promotes shine', 'Pairs perfectly with No. 4 Bond Shampoo'],
-        upsellService: { id: 'haircut-and-style', text: 'Lock in this hydration during your next Haircut & Style to ensure a smooth, silky blowout.' }
+        title: 'Moisturizing Leave-In Conditioner',
+        brand: 'CANTU',
+        price: '$8.00',
+        img: '/images/products/leave-in.jpg',
+        slug: 'leave-in-conditioner',
+        benefits: ['Deep moisturizes natural hair', 'Reduces breakage and tangles', 'Works on all hair types'],
+        upsellService: { id: 'sew-ins', text: 'Keep your natural hair moisturized underneath your sew-in with a quality leave-in conditioner.' }
     },
     {
-        title: 'No. 3 Hair Perfector',
-        brand: 'OLAPLEX',
-        price: '$30.00',
-        img: '/images/products/olaplex-no3.jpg',
-        slug: 'olaplex-no3',
-        benefits: ['Take-home bond-repair treatment', 'Strengthens and protects all hair types', 'Visibly reduces breakage and damage'],
-        upsellService: { id: 'hair-coloring', text: 'Our stylists recommend pairing No. 3 with in-salon Olaplex treatments for maximum bond repair.' }
+        title: 'Braid Spray',
+        brand: 'ORS OLIVE OIL',
+        price: '$7.00',
+        img: '/images/products/braid-spray.jpg',
+        slug: 'braid-spray',
+        benefits: ['Keeps braids hydrated and frizz-free', 'Soothes itchy scalp', 'Lightweight, no buildup formula'],
+        upsellService: { id: 'knotless-braids', text: 'Daily braid spray keeps your knotless braids looking fresh and your scalp comfortable between appointments.' }
     },
     {
-        title: 'Moroccanoil Treatment',
-        brand: 'MOROCCANOIL',
-        price: '$38.00',
-        img: '/images/products/nature-mist.jpg',
-        slug: 'moroccanoil-treatment',
-        benefits: ['Argan oil-infused for instant shine', 'Detangles and speeds up drying time', 'Suitable for all hair types'],
-        upsellService: { id: 'haircut-and-style', text: 'Ask your stylist to work Moroccanoil Treatment through your blowout for a sleek, glass-like finish.' }
+        title: 'Lace Glue Remover',
+        brand: 'GHOST BOND',
+        price: '$15.00',
+        img: '/images/products/lace-remover.jpg',
+        slug: 'lace-remover',
+        benefits: ['Safe adhesive dissolving formula', 'Protects hairline from damage', 'Works on all lace wig adhesives'],
+        upsellService: { id: 'wigs', text: 'Proper glue removal is the #1 way to protect your natural hairline. Never peel — always dissolve first.' }
     },
     {
-        title: 'Curl Defining Cream',
-        brand: 'MOROCCANOIL',
-        price: '$36.00',
-        img: '/images/products/curl-cream.jpg',
-        slug: 'curl-cream',
-        benefits: ['Defines and separates curls', 'Fights frizz with argan oil', 'Provides intense long-lasting hydration'],
-        upsellService: { id: 'haircut-and-style', text: 'Book a curly cut consultation — our stylists will match the right cream formula to your curl pattern.' }
+        title: 'Scalp Oil Serum',
+        brand: 'WILD GROWTH',
+        price: '$12.00',
+        img: '/images/products/scalp-oil.jpg',
+        slug: 'scalp-oil',
+        benefits: ['Stimulates healthy hair growth', 'Nourishes and conditions the scalp', 'Reduces thinning and breakage'],
+        upsellService: { id: 'sew-ins', text: 'Applying scalp oil 2-3x per week through your braid pattern keeps your natural hair healthy during protective styling.' }
     },
     {
-        title: 'Hydrate Shampoo',
-        brand: 'PUREOLOGY',
-        price: '$32.00',
-        img: '/images/products/color-shampoo.jpg',
-        slug: 'color-shampoo',
-        benefits: ['Sulfate-free color protection', 'Deep hydration for dry, color-treated hair', 'Vegan AntiFade Complex formula'],
-        upsellService: { id: 'hair-coloring', text: 'Essential for clients with color services — sulfate-free formulas extend vibrancy between visits.' }
-    },
-    {
-        title: 'Dry Texturizing Spray',
-        brand: 'ORIBE',
-        price: '$52.00',
-        img: '/images/products/texture-spray.jpg',
-        slug: 'texture-spray',
-        benefits: ['Triple-action: texture, volume & grit', 'Invisible hold — no white residue', 'Ideal for updos, braids & special occasions'],
-        upsellService: { id: 'haircut-and-style', text: 'Ask Debby to use this on your next updo or special occasion style — it makes your look last all day.' }
-    },
-    {
-        title: 'Rough Rider Clay',
-        brand: 'KEVIN MURPHY',
-        price: '$28.00',
-        img: '/images/products/sculpting-paste.jpg',
-        slug: 'sculpting-paste',
-        benefits: ['Matte finish with strong hold', 'Adds texture and structure', 'Easy to restyle throughout the day'],
-        upsellService: { id: 'mens', text: 'Our men\'s stylists swear by Kevin Murphy clay for a low-maintenance, effortlessly styled look.' }
-    },
-    {
-        title: 'Lash Bath Foam Cleanser',
-        brand: 'LASH CARE',
-        price: '$22.00',
-        img: '/images/products/lashes-cleanser.jpg',
-        slug: 'lashes-cleanser',
-        benefits: ['Oil-free — safe for lash extensions', 'Removes makeup without stripping adhesive', 'Daily use extends lash retention'],
-        upsellService: { id: 'lashes-and-brows', text: 'Essential for lash extension clients — daily cleansing is the #1 way to make your fills last longer.' }
+        title: 'Satin Bonnets (2-Pack)',
+        brand: 'KITSCH',
+        price: '$14.00',
+        img: '/images/products/satin-bonnet.jpg',
+        slug: 'satin-bonnet',
+        benefits: ['Preserves style and reduces frizz', 'Prevents breakage from cotton pillowcases', 'Works for all styles and lengths'],
+        upsellService: { id: 'quick-weaves', text: 'Sleeping in a satin bonnet is the single most important thing you can do to extend the life of any style.' }
     }
 ];
-
 
 export const BLOG_POSTS = [
     {
         id: '1',
-        slug: 'how-to-maintain-blonde-hair',
+        slug: 'protective-styling-101',
         category: 'hair-care',
-        title: 'The Ultimate Guide to Maintaining Bright, Healthy Blonde Hair',
-        synopsis: 'Learn professional secrets to preventing brassiness, maintaining hydration, and extending the life of your highlights between salon visits.',
-        date: 'October 12, 2026',
-        authorId: 'debby',
-        img: '/images/blog/blonde-maintenance.jpg',
+        title: 'Protective Styling 101: How to Keep Your Natural Hair Thriving',
+        synopsis: 'From sew-ins to braids, learn how to choose the right protective style and care for your natural hair underneath so it grows long and healthy.',
+        date: 'January 10, 2026',
+        authorId: 'adayshia',
+        img: '/images/blog/protective-styling.jpg',
         content: `
-            <p style="margin-bottom: 1.5rem">Going blonde is an investment of both time and money. While we handle the heavy lifting of safe lifting and toning in the salon, how you care for your hair at home dictates how long that beautiful, icy, or sun-kissed tone lasts.</p>
+            <p style="margin-bottom: 1.5rem">Protective styling is one of the most powerful tools in your natural hair journey. When done correctly, it can dramatically reduce breakage, retain length, and give your hair a much-needed break from daily manipulation.</p>
             
-            <h3 style="margin-top: 2rem; margin-bottom: 1rem">1. The Importance of Purple Shampoo</h3>
-            <p style="margin-bottom: 1.5rem">Purple shampoo is not just a marketing gimmick; it's color theory. Purple is directly opposite yellow on the color wheel, meaning it neutralizes brassy, warm tones that inevitably creep into lightened hair over time. We recommend using a high-quality purple shampoo once a week. Leave it on for 3-5 minutes before rinsing for maximum effect.</p>
+            <h3 style="margin-top: 2rem; margin-bottom: 1rem">What Counts as a Protective Style?</h3>
+            <p style="margin-bottom: 1.5rem">A protective style is any hairstyle that tucks away your ends — the oldest and most fragile part of your hair — to reduce exposure to friction, heat, and elements. Popular options include sew-ins, knotless braids, twists, and wigs. The key is that your natural hair is tucked and minimally manipulated.</p>
             
-            <h3 style="margin-top: 2rem; margin-bottom: 1rem">2. Hydration is Non-Negotiable</h3>
-            <p style="margin-bottom: 1.5rem">Lightening hair requires swelling the cuticle and removing natural pigment, which inherently dries out the strand. To combat this, you must replace the lost moisture. Swap out your standard conditioner for a deep-penetrating moisture mask at least once a week.</p>
+            <h3 style="margin-top: 2rem; margin-bottom: 1rem">Don't Neglect Your Hair Underneath</h3>
+            <p style="margin-bottom: 1.5rem">The biggest mistake people make with protective styles is forgetting about their natural hair once it's tucked away. Moisture and scalp care must continue throughout the entire wear period. Apply a lightweight oil or water-based moisturizer to your scalp 2-3 times per week to keep hair hydrated.</p>
             
-            <h3 style="margin-top: 2rem; margin-bottom: 1rem">3. Protecting the Bonds</h3>
-            <p style="margin-bottom: 1.5rem">If you're blonde, you need a bond-building treatment like Olaplex No. 3. This isn't just a conditioner; it actually repairs the broken disulfide bonds internally, preventing breakage and snapping at the ends.</p>
-            
-            <h3 style="margin-top: 2rem; margin-bottom: 1rem">4. Temperature Matters</h3>
-            <p style="margin-bottom: 1.5rem">Hot water opens the cuticle, allowing your expensive toner to literally wash down the drain. Always wash and rinse your hair in lukewarm or cool water to seal the cuticle and lock in the color and shine.</p>
+            <h3 style="margin-top: 2rem; margin-bottom: 1rem">Know When to Take It Down</h3>
+            <p style="margin-bottom: 1.5rem">A protective style that's left in too long can become damaging. Sew-ins should be taken down after 6-8 weeks. Braids after 6-8 weeks. Wigs can technically be worn indefinitely but should be removed and reinstalled to maintain scalp health. Leaving styles in too long leads to matting, breakage, and product buildup that can slow hair growth and damage your edges.</p>
         `,
         relatedFunnel: {
-            product: { id: 'olaplex-no3', title: 'Protect Your Color', description: 'Repairs broken bonds caused by lightening.', cta: 'Shop Olaplex' },
-            service: { categoryId: 'hair-coloring', serviceSlug: 'partial-balayage', title: 'Ready for a Touch-up?', description: 'Book a partial balayage to refresh your face-framing pieces.', cta: 'View Pricing' },
-            stylist: { id: 'debby', title: 'Book with an Expert Colorist', description: 'Debby specializes in lived-in blonding and color correction.', cta: 'View Portfolio' }
+            service: { categoryId: 'sew-ins', serviceSlug: 'full-sew-in', title: 'Ready for a Protective Style?', description: 'Book a full sew-in for the ultimate protective look.', cta: 'View Sew-In Services' },
+            stylist: { id: 'adayshia', title: 'Book with Adayshia', description: 'Adayshia specializes in protective styles tailored to your hair health.', cta: 'Book Now' }
         }
     },
     {
         id: '2',
-        slug: 'why-we-recommend-dazzle-dry',
-        category: 'nails',
-        title: 'Why We Switched to Dazzle Dry (And Why You Will Too)',
-        synopsis: 'Discover why Dazzle Dry is revolutionizing manicures with lightning-fast drying times, zero UV lamps, and non-toxic ingredients.',
-        date: 'November 05, 2026',
-        authorId: 'becky',
-        img: '/images/blog/dazzle-dry.jpg',
+        slug: 'knotless-vs-traditional-braids',
+        category: 'styling',
+        title: 'Knotless vs. Traditional Box Braids: Which is Right for You?',
+        synopsis: 'Breaking down the key differences between knotless and traditional braids so you can make the best choice for your hair health and style goals.',
+        date: 'February 3, 2026',
+        authorId: 'adayshia',
+        img: '/images/blog/knotless-braids.jpg',
         content: `
-            <p style="margin-bottom: 1.5rem">We are always looking for ways to improve the health and experience of our clients. That's why we are so excited to introduce Dazzle Dry to our nail service menu. It's not a gel, it's not a traditional polish, it's a completely unique system that is changing the game.</p>
+            <p style="margin-bottom: 1.5rem">Both styles are stunning and protective, but there are important differences that can significantly impact your hair health, comfort, and styling options.</p>
             
-            <h3 style="margin-top: 2rem; margin-bottom: 1rem">Dry in 5 Minutes. Without UV.</h3>
-            <p style="margin-bottom: 1.5rem">The biggest frustration with traditional polish is the drying time. We've all ruined a fresh manicure reaching for our keys. Dazzle Dry sets rock-hard in exactly 5 minutes. Best of all? It does this air-drying. No UV or LED lamps are required, completely removing any risk of UV exposure to your hands.</p>
+            <h3 style="margin-top: 2rem; margin-bottom: 1rem">The Traditional Braid: The Classic</h3>
+            <p style="margin-bottom: 1.5rem">Traditional box braids begin with a knot at the root — the extension hair is folded and looped to create the base of the braid. This can create more tension at the scalp, especially for those with fine or fragile edges. However, they tend to last slightly longer and hold up well against water and activity.</p>
             
-            <h3 style="margin-top: 2rem; margin-bottom: 1rem">Impeccable Wear</h3>
-            <p style="margin-bottom: 1.5rem">While traditional polish might chip in 2-3 days, Dazzle Dry is engineered to wear flawlessly for 7-14 days on hands, and over a month on toes. The flexibility in the formula prevents the standard cracking and chipping.</p>
+            <h3 style="margin-top: 2rem; margin-bottom: 1rem">The Knotless Braid: The Modern Evolution</h3>
+            <p style="margin-bottom: 1.5rem">Knotless braids start with your own natural hair and gradually incorporate extension hair as the braid progresses down the shaft. This eliminates the knot entirely, which means: less tension at the root, healthier edges, less pain during installation, and a flatter, more natural-looking braid.</p>
             
-            <h3 style="margin-top: 2rem; margin-bottom: 1rem">Non-Toxic & Vegan</h3>
-            <p style="margin-bottom: 1.5rem">Dazzle Dry is formulated without the harsh, reactive chemicals found in traditional polish and gels. It is hypoallergenic, vegan, and cruelty-free. It does not contain nitrocellulose, which is the primary cause of nail yellowing.</p>
-            
-            <h3 style="margin-top: 2rem; margin-bottom: 1rem">Easy, Damage-Free Removal</h3>
-            <p style="margin-bottom: 1.5rem">Unlike gel which requires soaking in harsh acetone and scraping (which can deeply damage the nail bed if done incorrectly), Dazzle Dry wipes off with regular nail polish remover just like standard polish.</p>
+            <h3 style="margin-top: 2rem; margin-bottom: 1rem">My Recommendation</h3>
+            <p style="margin-bottom: 1.5rem">If you have fine edges, have experienced traction alopecia, or want the most natural-looking finish — knotless every single time. The slightly higher price is absolutely worth the reduced risk to your hairline and the improved look. Your edges are precious!</p>
         `,
         relatedFunnel: {
-            product: { id: 'curl-cream', title: 'Maintain Hydration', description: 'Keep your cuticles sealed at home.', cta: 'Shop Hair Care' },
-            service: { categoryId: 'nails', serviceSlug: 'dazzle-dry-manicure', title: 'Try Dazzle Dry', description: 'Experience the 5-minute air dry for yourself.', cta: 'Book Now' },
-            stylist: { id: 'becky', title: 'Consult with Becky', description: 'Our leading nail technician and esthetician.', cta: 'View Portfolio' }
+            service: { categoryId: 'knotless-braids', serviceSlug: 'medium-knotless', title: 'Book Your Braids', description: 'Choose from small, medium, or large knotless braids.', cta: 'View Pricing' },
+            stylist: { id: 'adayshia', title: 'Consult with Adayshia', description: 'Let\'s find the perfect braid size and length for your lifestyle.', cta: 'Book Now' }
         }
     },
     {
         id: '3',
-        slug: 'understanding-hair-porosity',
+        slug: 'how-to-maintain-sew-in',
         category: 'hair-care',
-        title: 'Why Hair Porosity is the Secret to Perfect Styling',
-        synopsis: 'Stop buying the wrong products. Learn how to determine your hair porosity and the best practices for low, normal, and high porosity hair.',
-        date: 'December 10, 2026',
-        authorId: 'briana',
-        img: '/images/blog/hair-texture.jpg',
+        title: 'How to Maintain Your Sew-In Between Appointments',
+        synopsis: 'A sew-in is an investment. Here\'s how to maximize its lifespan and keep your natural hair thriving underneath.',
+        date: 'March 15, 2026',
+        authorId: 'adayshia',
+        img: '/images/blog/sew-in-care.jpg',
         content: `
-            <p style="margin-bottom: 1.5rem">We often categorize our hair by its texture—straight, wavy, or curly—but the true secret to understanding what products will work for you lies in your hair's <strong>porosity</strong>. Porosity refers to your hair's ability to absorb and retain moisture, dictated by the structure of its outermost layer, the cuticle.</p>
+            <p style="margin-bottom: 1.5rem">You walked out of your appointment looking flawless. Now let's make sure that lasts as long as possible — while keeping your natural hair healthy underneath.</p>
             
-            <h3 style="margin-top: 2rem; margin-bottom: 1rem">What is Low Porosity?</h3>
-            <p style="margin-bottom: 1.5rem">In low porosity hair, the cuticles are tightly bound and lay flat, like overlapping roof shingles. This means it's hard for moisture to get in, but once it's in, it stays. Standard products often just sit on the surface, causing buildup.</p>
-            <p style="margin-bottom: 1.5rem"><strong>Best Practice for Low Porosity:</strong> Use lightweight, liquid-based products. When deep conditioning, apply heat (like a warm towel or sitting under a dryer) to help lift the cuticle and allow the moisture to penetrate.</p>
+            <h3 style="margin-top: 2rem; margin-bottom: 1rem">1. Moisturize Your Scalp Weekly</h3>
+            <p style="margin-bottom: 1.5rem">Your scalp still needs moisture even when your natural hair is tucked away. Use a lightweight scalp oil or diluted leave-in conditioner applied directly to your braid pattern through a spray bottle or applicator tip bottle 2-3 times per week.</p>
             
-            <h3 style="margin-top: 2rem; margin-bottom: 1rem">What is High Porosity?</h3>
-            <p style="margin-bottom: 1.5rem">High porosity hair has widely spaced cuticles spread apart or even missing. This hair absorbs moisture instantly but loses it just as fast, leading to chronic dryness, frizz, and tangling. This is often caused by chemical treatments, heat damage, or simply genetics.</p>
-            <p style="margin-bottom: 1.5rem"><strong>Best Practice for High Porosity:</strong> Layer your products. Start with a water-based leave-in, follow with a thick cream, and seal it with an oil or butter (the LOC method). You also need regular protein treatments to help fill in the gaps in the cuticle.</p>
+            <h3 style="margin-top: 2rem; margin-bottom: 1rem">2. Wash Carefully</h3>
+            <p style="margin-bottom: 1.5rem">Yes, you can wash your sew-in! Dilute your shampoo with water and apply it to your scalp in sections. Rinse thoroughly and gently squeeze (never rub) water out of the weave. Allow it to air dry thoroughly to prevent mildew and odor.</p>
             
-            <h3 style="margin-top: 2rem; margin-bottom: 1rem">The Float Test</h3>
-            <p style="margin-bottom: 1.5rem">Want to find out your porosity? Take a clean, shed strand of hair (must be clean, no products) and drop it into a glass of room temperature water. Let it sit for 2-4 minutes.
-            <br>• If it floats at the top: Low porosity.
-            <br>• If it sinks to the middle: Normal porosity.
-            <br>• If it sinks to the bottom quickly: High porosity.</p>
+            <h3 style="margin-top: 2rem; margin-bottom: 1rem">3. Sleep in a Satin Bonnet Every Night</h3>
+            <p style="margin-bottom: 1.5rem">This is non-negotiable. Cotton pillowcases create friction that frizzes and damages your weave — and worse, they pull moisture from your natural hair. A satin bonnet or silk pillowcase preserves your style and keeps your natural hair hydrated throughout the night.</p>
             
-            <p style="margin-bottom: 1.5rem">Understanding your hair is the first step. The second is having a professional assess it and curate a routine specifically for you.</p>
+            <h3 style="margin-top: 2rem; margin-bottom: 1rem">4. Know When to Come In for a Refresh</h3>
+            <p style="margin-bottom: 1.5rem">A full sew-in should be refreshed or taken down completely at 6-8 weeks. Don't push it beyond 8 weeks — the natural hair grows out and starts to lump and mat against the tracks, which can cause serious breakage when removed.</p>
         `,
         relatedFunnel: {
-            product: { id: 'nature-mist', title: 'Lightweight Hold', description: 'Perfect for low porosity hair that builds up easily.', cta: 'Shop Mist' },
-            service: { categoryId: 'haircut-and-style', serviceSlug: 'shampoo-and-blowdry', title: 'Professional Assessment', description: 'Let us assess your porosity and treat it right.', cta: 'Book a Blowdry' },
-            stylist: { id: 'briana', title: 'Texture Expert', description: 'Briana curates routines for all hair porosities and types.', cta: 'View Portfolio' }
+            product: { id: 'scalp-oil', title: 'Scalp Oil Serum', description: 'Keep your natural hair nourished underneath your sew-in.', cta: 'Shop Scalp Oil' },
+            service: { categoryId: 'sew-ins', serviceSlug: 'partial-sew-in', title: 'Time for a Refresh?', description: 'Book your next sew-in appointment with Adayshia.', cta: 'Book Now' },
+            stylist: { id: 'adayshia', title: 'Consult Adayshia', description: 'Get personalized aftercare recommendations for your hair type.', cta: 'Book Consultation' }
         }
-    }
-
-    ,
+    },
     {
         id: '4',
-        slug: 'balayage-vs-highlights',
+        slug: 'wig-care-guide',
         category: 'styling',
-        title: 'Balayage vs. Highlights: Which is Right for You?',
-        synopsis: 'Confused by color jargon? We break down the differences between traditional highlights and hand-painted balayage so you can book with confidence.',
-        date: 'January 15, 2027',
-        authorId: 'angela',
-        img: '/images/blog/balayage.jpg',
+        title: 'The Complete Wig Care Guide: Make Your Unit Last Longer',
+        synopsis: 'Whether it\'s a lace front, full lace, or headband wig, proper care dramatically extends the life of your investment.',
+        date: 'April 20, 2026',
+        authorId: 'adayshia',
+        img: '/images/blog/wig-care.jpg',
         content: `
-            <p style="margin-bottom: 1.5rem">When you want to add dimension to your hair, the two most popular options are highlights and balayage. But what exactly is the difference, and which one will give you the results you're dreaming of?</p>
-            <h3 style="margin-top: 2rem; margin-bottom: 1rem">Traditional Highlights</h3>
-            <p style="margin-bottom: 1.5rem">Highlights use foils to lighten specific sections of hair from the root to the ends. This creates a more uniform, structured lift. If you want a significant color change or a bright, "blonde all over" look right to the root, traditional highlights are your best bet.</p>
-            <h3 style="margin-top: 2rem; margin-bottom: 1rem">Balayage: The Art of Hand-Painting</h3>
-            <p style="margin-bottom: 1.5rem">Balayage is a French word meaning "to sweep." It's a freehand painting technique where the lightener is swept onto the surface of the hair. The result is a soft, natural, sun-kissed gradient that leaves the roots darker. It is incredibly low-maintenance, as the grow-out line is soft and diffused.</p>
-            <h3 style="margin-top: 2rem; margin-bottom: 1rem">The Verdict</h3>
-            <p style="margin-bottom: 1.5rem">Choose highlights for structure, bright roots, and major changes. Choose balayage for a low-maintenance, lived-in, natural glow.</p>
+            <p style="margin-bottom: 1.5rem">A quality wig is an investment — and like any investment, how you care for it determines how long it pays off. Here's everything you need to know to keep your unit looking fresh and your hairline protected.</p>
+            
+            <h3 style="margin-top: 2rem; margin-bottom: 1rem">Proper Adhesive Removal</h3>
+            <p style="margin-bottom: 1.5rem">If you're wearing a glued-down lace wig, never — and I mean NEVER — pull the lace off without proper adhesive removal. Apply a dissolving agent like Ghost Bond Remover or isopropyl alcohol to the lace's edge, let it soak in for 30-60 seconds, and gently peel starting at the corner. Rushing this step is how hairlines get damaged.</p>
+            
+            <h3 style="margin-top: 2rem; margin-bottom: 1rem">Washing Your Wig</h3>
+            <p style="margin-bottom: 1.5rem">Wash your wig unit every 7-14 days of regular wear. Use a gentle, sulfate-free shampoo. Lay the wig flat on a wig stand, work shampoo through the hair in a downward direction (never circular — this causes tangles), rinse thoroughly, and condition from mid-shaft to ends only.</p>
+            
+            <h3 style="margin-top: 2rem; margin-bottom: 1rem">Storing Correctly</h3>
+            <p style="margin-bottom: 1.5rem">Store your wig on a wig stand or mannequin head to maintain its shape. If storing long-term, place in a silk bag in a cool, dry place away from direct sunlight. Heat and UV exposure will fade and dry out the hair fiber over time.</p>
         `,
         relatedFunnel: {
-            product: { id: 'olaplex-no3', title: 'Pre-Lightening Care', description: 'Prep your hair before your next big color shift.', cta: 'Shop Olaplex' },
-            service: { categoryId: 'hair-coloring', serviceSlug: 'full-balayage', title: 'Get the Look', description: 'Book a custom balayage session.', cta: 'Book Service' },
-            stylist: { id: 'angela', title: 'Meet Your Colorist', description: 'Angela utilizes hand-painting techniques for seamless blends.', cta: 'View Portfolio' }
+            product: { id: 'lace-remover', title: 'Wig Care Essentials', description: 'Protect your hairline with proper adhesive remover.', cta: 'Shop Now' },
+            service: { categoryId: 'wigs', serviceSlug: 'wig-install-glue', title: 'Professional Wig Install', description: 'Get a flawless install that protects your natural edges.', cta: 'Book Now' },
+            stylist: { id: 'adayshia', title: 'Ask Adayshia', description: 'Personalized wig care recommendations for your specific unit type.', cta: 'Book Consultation' }
         }
     },
     {
         id: '5',
-        slug: 'benefits-of-regular-waxing',
-        category: 'waxing',
-        title: 'Shaving vs. Waxing: Why Your Skin Deserves Better',
-        synopsis: 'Tired of razor burn and stubble? Discover the long-term skincare benefits of switching to professional waxing.',
-        date: 'February 02, 2027',
-        authorId: 'becky',
-        img: '/images/blog/waxing.jpg',
+        slug: 'quick-weave-vs-sew-in',
+        category: 'styling',
+        title: 'Quick Weave vs. Sew-In: Which Style Is Right for You?',
+        synopsis: 'Both are beautiful and protective — but they serve very different purposes. Here\'s how to choose the right install for your lifestyle and hair goals.',
+        date: 'March 20, 2026',
+        authorId: 'adayshia',
+        img: '/images/blog/quick-weave-tips.jpg',
         content: `
-            <p style="margin-bottom: 1.5rem">We all know the frustration: you shave in the morning, and by dinner, the stubble is back. Not to mention the irritation, razor bumps, and ingrown hairs. Here is why switching to professional waxing is a game-changer for your skin.</p>
-            <h3 style="margin-top: 2rem; margin-bottom: 1rem">1. Longer Lasting Results</h3>
-            <p style="margin-bottom: 1.5rem">Waxing removes hair from the root, unlike shaving which just slices it at the surface. This means you get weeks of smooth skin, not days.</p>
-            <h3 style="margin-top: 2rem; margin-bottom: 1rem">2. Finer, Softer Regrowth</h3>
-            <p style="margin-bottom: 1.5rem">Over time, regular waxing damages the hair follicle, causing hair to grow back finer, softer, and sparser. Shaving leaves a blunt edge, making regrowth feel rough and thick.</p>
-            <h3 style="margin-top: 2rem; margin-bottom: 1rem">3. Gentle Exfoliation</h3>
-            <p style="margin-bottom: 1.5rem">Waxing doesn't just remove hair; it strips away the outermost layer of dead skin cells, leaving your skin incredibly smooth and radiant.</p>
-            <p style="margin-bottom: 1.5rem">At Hair Symmetry, we use high-quality, sensitive-skin-friendly waxes like Nufree to ensure a comfortable experience and flawless results.</p>
+            <p style="margin-bottom: 1.5rem">Two of my most-booked services — and the question I get asked almost every consultation: <em>"What's the difference between a quick weave and a sew-in, and which one should I get?"</em> Great question. Let me break it down for you.</p>
+
+            <h3 style="margin-top: 2rem; margin-bottom: 1rem">The Quick Weave: Speed, Glam, Versatility</h3>
+            <p style="margin-bottom: 1.5rem">A quick weave is installed by gluing weft extensions directly onto a protective cap placed over your braided-down hair. It's faster, more affordable, and perfect for events, photoshoots, or when you want a fresh look without a major time commitment. My <strong>Bombshell Curls</strong> and <strong>Pin Curl</strong> quick weaves are fan favorites — full, bouncy, and absolutely gorgeous in under an hour. The tradeoff: quick weaves typically last 2-4 weeks with proper care.</p>
+
+            <h3 style="margin-top: 2rem; margin-bottom: 1rem">The Sew-In: Longevity, Protection, Luxury</h3>
+            <p style="margin-bottom: 1.5rem">A sew-in weave is sewn onto a cornrow braid base without any glue. It's more durable, lasts 6-8 weeks, and is a true protective style — your natural hair stays braided and protected underneath. A sew-in feels more like "your own hair" because it moves naturally and you can wash it without the style coming apart. Options like my <strong>Vixen Sew-In</strong> let you wear ponytails, side parts, and more. It's the ultimate versatile protective install.</p>
+
+            <h3 style="margin-top: 2rem; margin-bottom: 1rem">My Recommendation by Lifestyle</h3>
+            <p style="margin-bottom: 1.5rem">Choose a <strong>quick weave</strong> if: you want a fast turnaround, you have an event coming up, or you like to switch styles frequently. Choose a <strong>sew-in</strong> if: you want a longer-lasting protective style, care about length retention, or want to minimize day-to-day styling time. Not sure? Book a consultation and I'll tell you exactly what your hair needs. 💕</p>
         `,
         relatedFunnel: {
-            product: { id: 'color-shampoo', title: 'Gentle Cleansing', description: 'Use gentle products post-waxing to avoid irritation.', cta: 'Shop Care' },
-            service: { categoryId: 'waxing', serviceSlug: 'eyebrow-wax', title: 'Ditch the Razor', description: 'Experience our Nufree waxing system.', cta: 'Book Waxing' },
-            stylist: { id: 'becky', title: 'Waxing Specialist', description: 'Becky provides quick, comfortable hair removal.', cta: 'View Portfolio' }
+            service: { categoryId: 'quick-weaves', serviceSlug: 'bombshell-curls', title: 'Book a Quick Weave with Adayshia', description: 'Fast, glamorous, and affordable. Starting at $45.', cta: 'View Quick Weave Pricing' },
+            stylist: { id: 'adayshia', title: 'Book a Sew-In Instead', description: 'Ready for a full protective install? I\'ve got you covered.', cta: 'Book Now' }
         }
     },
     {
         id: '6',
-        slug: 'bridal-hair-trends-2027',
-        category: 'styling',
-        title: 'Top 5 Bridal Hair Trends for the Modern Bride',
-        synopsis: 'Planning your big day? Explore the most stunning, elegant bridal hair trends defining this wedding season.',
-        date: 'March 10, 2027',
-        authorId: 'debby',
-        img: '/images/blog/bridal.jpg',
+        slug: 'how-to-prep-your-hair-before-appointment',
+        category: 'hair-care',
+        title: 'How to Prep Your Hair Before Your Appointment (And Why It Matters)',
+        synopsis: 'Coming in prepared makes all the difference — for your results, your appointment time, and your hair health. Here\'s exactly what to do before you arrive.',
+        date: 'April 5, 2026',
+        authorId: 'adayshia',
+        img: '/images/blog/hair-prep.jpg',
         content: `
-            <p style="margin-bottom: 1.5rem">Your wedding hair should be a reflection of your personal style—elevated. Here are the top trends our styling team is creating for brides this season.</p>
-            <h3 style="margin-top: 2rem; margin-bottom: 1rem">1. The Textured Low Bun</h3>
-            <p style="margin-bottom: 1.5rem">Move over, tight chignons. The modern low bun is all about loose, romantic texture, face-framing tendrils, and effortless elegance. It pairs perfectly with both veils and floral accessories.</p>
-            <h3 style="margin-top: 2rem; margin-bottom: 1rem">2. Old Hollywood Waves</h3>
-            <p style="margin-bottom: 1.5rem">For the glamourous bride, deep, uniform, glossy waves swept to one side offer a timeless, red-carpet-ready look. This style requires expert setting and holding products to last through the reception.</p>
-            <h3 style="margin-top: 2rem; margin-bottom: 1rem">3. Pearl Embellishments</h3>
-            <p style="margin-bottom: 1.5rem">Accessories are trending hard, specifically pearl pins scattered through braids or nested in updos, adding a subtle touch of luxury without overpowering the dress.</p>
-            <p style="margin-bottom: 1.5rem">Remember, your wedding hair starts months in advance with a healthy trim and color maintenance plan.</p>
+            <p style="margin-bottom: 1.5rem">One of the most common questions I get from new clients is: <em>"How should I come to my appointment?"</em> And I cannot stress this enough — how you prepare your hair before you arrive has a direct impact on your results, your appointment length, and the health of your natural hair. Here's everything you need to know.</p>
+
+            <h3 style="margin-top: 2rem; margin-bottom: 1rem">1. Come with Hair Washed and COMPLETELY Dry</h3>
+            <p style="margin-bottom: 1.5rem">This is non-negotiable at A Deja Vu Experience. Your hair must be fully washed and completely dry before your appointment — not just damp, completely dry. Wet hair under a sew-in braid base holds moisture in, which leads to mildew, odor, and potential scalp issues. If you arrive with wet hair, I may need to reschedule your appointment — and I'd hate for that to happen to you.</p>
+
+            <h3 style="margin-top: 2rem; margin-bottom: 1rem">2. Purchase Your Extensions in Advance</h3>
+            <p style="margin-bottom: 1.5rem">Hair extensions are not provided at my suite — you'll need to purchase your bundles, wigs, closures, or frontals before you arrive. Not sure what to buy? DM me on Instagram <strong>@adejavuexperience</strong> before your appointment and I'll tell you exactly what type, texture, and how many bundles you need for the look you want.</p>
+
+            <h3 style="margin-top: 2rem; margin-bottom: 1rem">3. Detangle Your Hair Before Arriving</h3>
+            <p style="margin-bottom: 1.5rem">If your hair is matted or severely tangled, that adds time to your appointment — and potentially extra charges. Take 10-15 minutes after washing to gently detangle with a wide-tooth comb while applying a leave-in conditioner. Your hair (and your stylist) will thank you.</p>
+
+            <h3 style="margin-top: 2rem; margin-bottom: 1rem">4. Your Address is Sent the Day Before</h3>
+            <p style="margin-bottom: 1.5rem">A Deja Vu Experience is a home-based private suite in Waxahachie, TX. Your appointment address will be texted to you the day before your scheduled visit. Please do not DM for the address — it's sent automatically via the booking system. 📍</p>
         `,
         relatedFunnel: {
-            product: { id: 'texture-spray', title: 'All Day Hold', description: 'The exact spray we use to lock in bridal looks.', cta: 'Shop Spray' },
-            service: { categoryId: 'haircut-and-style', serviceSlug: 'special-occasion-styling', title: 'Bridal Trial', description: 'Book a consultation for your big day.', cta: 'Book Trial' },
-            stylist: { id: 'debby', title: 'Bridal Expert', description: 'Debby specializes in romantic, lasting updos.', cta: 'View Portfolio' }
+            service: { categoryId: 'sew-ins', serviceSlug: 'full-sew-in', title: 'Ready to Book?', description: 'Schedule your appointment now. Your transformation is waiting.', cta: 'Book Your Appointment' },
+            stylist: { id: 'adayshia', title: 'Questions? DM Adayshia', description: 'Follow on Instagram for real-time tips, updates, and style inspo.', cta: 'Follow @adejavuexperience' }
         }
     },
     {
         id: '7',
-        slug: 'professional-gloss-treatment',
+        slug: 'protecting-your-edges',
         category: 'hair-care',
-        title: 'The Magic of a Professional Hair Gloss',
-        synopsis: 'Want glass-like shine and vibrant color without the commitment? Uncover the secret weapon of top stylists: the hair gloss.',
-        date: 'April 05, 2027',
-        authorId: 'angela',
-        img: '/images/blog/gloss.jpg',
+        title: 'Protecting Your Edges: Why Your Hairline is Everything',
+        synopsis: 'Your edges are the most delicate part of your hair — and once they\'re gone, they\'re hard to get back. Here\'s how to protect them through every style.',
+        date: 'April 28, 2026',
+        authorId: 'adayshia',
+        img: '/images/blog/edge-care.jpg',
         content: `
-            <p style="margin-bottom: 1.5rem">If your hair is feeling dull, looking brassy, or lacking that "just left the salon" vibrancy, a gloss treatment is the quick, transformative fix you need.</p>
-            <h3 style="margin-top: 2rem; margin-bottom: 1rem">What is a Gloss?</h3>
-            <p style="margin-bottom: 1.5rem">A gloss (or glaze) is a demi-permanent treatment that coats the cuticle. It can be clear (just for immense shine and conditioning) or tinted (to combat brassiness, refresh faded ends, or add a subtle tonal shift).</p>
-            <h3 style="margin-top: 2rem; margin-bottom: 1rem">The Benefits</h3>
-            <ul style="margin-bottom: 1.5rem; padding-left: 1.5rem; line-height: 1.6;">
-                <li><strong>Unreal Shine:</strong> By closing and smoothing the cuticle securely, light reflects off the hair perfectly.</li>
-                <li><strong>Color Correction:</strong> It neutralizes unwanted tones (like turning yellow blonde back to icy).</li>
-                <li><strong>No Commitment:</strong> It gently fades out over 4-6 weeks without leaving a harsh root line.</li>
-            </ul>
-            <p style="margin-bottom: 1.5rem">A gloss can be added to the end of any service and only takes about 15-20 minutes at the bowl!</p>
+            <p style="margin-bottom: 1.5rem">Your hairline is your crown, your frame — and it's also the most vulnerable part of your hair. Tension, improper installs, tight styles, and lack of moisture are the biggest culprits behind thinning edges and traction alopecia. As your stylist, protecting your edges is always my top priority in every install I do.</p>
+
+            <h3 style="margin-top: 2rem; margin-bottom: 1rem">What Causes Edge Thinning?</h3>
+            <p style="margin-bottom: 1.5rem">The #1 cause of thinning edges is <strong>tension</strong> — too-tight braids, heavy extensions, or styles that constantly pull on the hairline. Other causes include sleeping without a satin bonnet, excessive use of edge control products with harsh alcohols, and wearing the same part in the same place repeatedly. Even your favorite ponytail can be thinning your edges if you're not careful.</p>
+
+            <h3 style="margin-top: 2rem; margin-bottom: 1rem">How I Protect Your Edges at Every Appointment</h3>
+            <p style="margin-bottom: 1.5rem">At A Deja Vu Experience, I braid the hair in a way that distributes weight evenly without excessive pulling at the hairline. For styles like knotless braids, starting with your own hair (instead of a knot) removes tension at the root entirely. For sew-ins, I never sew tracks directly onto hairline braids — your edges are always left out or protected with a closure/frontal to ensure zero tension on the perimeter.</p>
+
+            <h3 style="margin-top: 2rem; margin-bottom: 1rem">Daily Edge Care Routine</h3>
+            <p style="margin-bottom: 1.5rem">Apply a lightweight oil (castor oil, jamaican black castor oil, or peppermint oil) to your edges 2-3 times per week. Massage gently to stimulate blood flow to the follicle. Wrap your edges with a satin scarf every night — and use a light-hold edge control (not a heavy gel that flakes and clogs follicles). Consistency is everything.</p>
         `,
         relatedFunnel: {
-            product: { id: 'color-shampoo', title: 'Prolong the Shine', description: 'Sulfate-free shampoo to protect your new gloss.', cta: 'Shop Shampoo' },
-            service: { categoryId: 'hair-coloring', serviceSlug: 'color-gloss', title: 'Transform Your Ends', description: 'Add a gloss to any cut or color appointment.', cta: 'Book Gloss' },
-            stylist: { id: 'angela', title: 'Glossing Master', description: 'Angela knows exactly what tone to glaze you with.', cta: 'View Portfolio' }
+            service: { categoryId: 'knotless-braids', serviceSlug: 'medium-knotless', title: 'Protect Your Edges with Knotless Braids', description: 'Zero tension at the root. The safest braid style for your hairline.', cta: 'Book Knotless Braids' },
+            product: { id: 'scalp-oil', title: 'Scalp & Edge Oil', description: 'Nourish your scalp and hairline daily with our recommended growth oil.', cta: 'Shop Now' },
+            stylist: { id: 'adayshia', title: 'Book with Adayshia', description: 'Every install is done with your hair health in mind — always.', cta: 'Book Appointment' }
         }
     },
     {
         id: '8',
-        slug: 'mens-grooming-beyond-clippers',
+        slug: 'everything-about-custom-wigs',
         category: 'styling',
-        title: "Men's Grooming: Beyond the Basic Clipper Cut",
-        synopsis: "Elevate your style. Discover why modern men's grooming is about scissor work, texture, and proper scalp care.",
-        date: 'April 22, 2027',
-        authorId: 'miranda',
-        img: '/images/blog/mens-hair.jpg',
-        content: `
-            <p style="margin-bottom: 1.5rem">The days of the standard $15 buzz cut are over. Modern men are recognizing that a great haircut is the foundation of their personal style and professional image.</p>
-            <h3 style="margin-top: 2rem; margin-bottom: 1rem">The Power of Scissor Work</h3>
-            <p style="margin-bottom: 1.5rem">While clippers are great for fades, utilizing scissors on the top and sides allows for customized texture, tailored weight removal, and a shape that grows out cleanly. It provides a bespoke finish that clippers simply cannot achieve.</p>
-            <h3 style="margin-top: 2rem; margin-bottom: 1rem">Scalp Health is Hair Health</h3>
-            <p style="margin-bottom: 1.5rem">Men are prone to scalp issues like dandruff and thinning. A professional salon visit includes a thorough scalp cleanse, massage to stimulate blood flow, and product recommendations to maintain a healthy environment for hair growth.</p>
-            <p style="margin-bottom: 1.5rem">A precision cut takes time, skill, and an understanding of your unique head shape and hair growth patterns.</p>
-        `,
-        relatedFunnel: {
-            product: { id: 'sculpting-paste', title: 'Daily Control', description: 'Matte-finish paste for unstructured texture.', cta: 'Shop Paste' },
-            service: { categoryId: 'for-men', serviceSlug: 'mens-cut', title: 'Bespoke Scissor Work', description: 'Upgrade from the standard clipper fade.', cta: 'Book Cut' },
-            stylist: { id: 'miranda', title: "Men's Specialist", description: 'Miranda provides tailored texture and head-shape analysis.', cta: 'View Portfolio' }
-        }
-    },
-    {
-        id: '9',
-        slug: 'ultimate-guide-eyelash-extensions',
-        category: 'lashes',
-        title: 'Wake Up Flawless: The Ultimate Guide to Lash Extensions',
-        synopsis: 'Ditch the mascara. Everything you need to know about getting, maintaining, and loving custom eyelash extensions.',
-        date: 'May 12, 2027',
-        authorId: 'becky',
-        img: '/images/blog/lashes.jpg',
-        content: `
-            <p style="margin-bottom: 1.5rem">Imagine waking up, doing absolutely nothing to your eyes, and looking polished, bright, and ready to go. That's the magic of individual eyelash extensions.</p>
-            <h3 style="margin-top: 2rem; margin-bottom: 1rem">Classic vs. Volume vs. Hybrid</h3>
-            <p style="margin-bottom: 1.5rem">We customize every set. <strong>Classic</strong> attaches one extension to one natural lash for a mascara-look. <strong>Volume</strong> attaches a handmade fan of 3-5 ultra-fine lashes to one natural lash for fluff and drama. <strong>Hybrid</strong> mixes the two for a textured, wispy look.</p>
-            <h3 style="margin-top: 2rem; margin-bottom: 1rem">The Golden Rules of Lash Care</h3>
-            <ul style="margin-bottom: 1.5rem; padding-left: 1.5rem; line-height: 1.6;">
-                <li><strong>Wash them daily:</strong> Use a lash-safe foaming cleanser to remove oils and debris that break down the adhesive.</li>
-                <li><strong>No oil near the eyes:</strong> Oil dissolves the glue. Check your makeup removers and eye creams!</li>
-                <li><strong>Brush them:</strong> Use a clean spoolie every morning to keep them fluffy and separated.</li>
-            </ul>
-            <p style="margin-bottom: 1.5rem">Extensions require "fills" every 2-3 weeks to replace lashes that have naturally shed.</p>
-        `,
-        relatedFunnel: {
-            product: { id: 'lashes-cleanser', title: 'Lash Safe Foam', description: 'Keep your extensions fluffy and clean daily.', cta: 'Shop Cleanser' },
-            service: { categoryId: 'lashes-and-brows', serviceSlug: 'eyelash-extensions', title: 'Wake Up Flawless', description: 'Custom classic, hybrid, or volume sets.', cta: 'Book Lashes' },
-            stylist: { id: 'becky', title: 'Lash Artist', description: 'Becky maps the perfect fan layout for your eye shape.', cta: 'View Portfolio' }
-        }
-    },
-    {
-        id: '10',
-        slug: 'olaplex-science-explained',
-        category: 'products',
-        title: "The Science of Olaplex: Why It's Not Just Another Conditioner",
-        synopsis: "Unpacking the patented chemistry behind the industry's most famous bond- builder, and why your damaged hair depends on it.",
-        date: 'June 01, 2027',
-        authorId: 'debby',
-        img: '/images/blog/olaplex.jpg',
-        content: `
-            <p style="margin-bottom: 1.5rem">If you've ever bleached your hair, you've likely heard a stylist tell you that you need Olaplex. But why? Is it just hype, or is there real science behind the little bottles?</p>
-            <h3 style="margin-top: 2rem; margin-bottom: 1rem">The Anatomy of Hair Damage</h3>
-            <p style="margin-bottom: 1.5rem">Your hair gets its structure from disulfide bonds. When you apply chemicals (color/bleach), use hot tools, or even go out in the sun, these bonds break. Broken bonds lead to frizz, split ends, and eventually, hair breakage.</p>
-            <h3 style="margin-top: 2rem; margin-bottom: 1rem">The Patented Molecule</h3>
-            <p style="margin-bottom: 1.5rem">Most deep conditioners mask damage by coating the hair in silicones or proteins, making it feel soft temporarily. Olaplex contains a patented active ingredient (Bis-Aminopropyl Diglycol Dimaleate) that works on a molecular level. It seeks out single sulfur hydrogen bonds and cross-links them back together into double disulfide bonds.</p>
-            <p style="margin-bottom: 1.5rem"><strong>It literally rebuilds the broken structure of your hair from the inside out.</strong> We use No. 1 and No. 2 in the salon during color services to prevent damage, but using No. 3 at home is vital for continuous repair.</p>
-        `,
-        relatedFunnel: {
-            product: { id: 'olaplex-no3', title: 'The Holy Grail', description: 'Take the repair process home with you.', cta: 'Shop Olaplex' },
-            service: { categoryId: 'hair-coloring', serviceSlug: 'olaplex-treatment', title: 'In-Salon Repair', description: 'Book a standalone No. 1 and No. 2 treatment.', cta: 'Book Repair' },
-            stylist: { id: 'debby', title: 'Damage Reversal', description: 'Consult with Debby on saving compromised hair.', cta: 'View Portfolio' }
-        }
-    },
-    // --- 7 New Careers Benefits Blogs --- //
-    {
-        id: '11',
-        slug: 'established-elite-clientele',
-        category: 'salon-careers',
-        title: 'Building a Book: Why Our Established Clientele is Your Biggest Advantage',
-        synopsis: 'Starting at a new salon can be terrifying. In this post, we explore how our overflow of premium clientele in Wexford removes the stress of building a book.',
-        date: 'March 15, 2026',
-        authorId: 'debby',
-        img: '/images/services/haircut-and-style.jpg',
-        content: `
-            <p style="margin-bottom: 1.5rem">The most daunting aspect of changing salons is the fear of losing your book. At Hair Symmetry, we have spent 38 years cultivating one of the most loyal, high-retention clientele bases in the North Hills.</p>
-            <h3 style="margin-top: 2rem; margin-bottom: 1rem">Zero "Walk-In" Anxiety</h3>
-            <p style="margin-bottom: 1.5rem">Many salons promise you will be busy, but what they really mean is you will be taking random, inconsistent walk-ins. Because of our strict reputation for excellence, our established clientele spans decades. When an opening happens natively on our books, those high-ticket color and extension clients are immediately funneled to our newest talent.</p>
-            <h3 style="margin-top: 2rem; margin-bottom: 1rem">A Clientele that Values Your Art</h3>
-            <p style="margin-bottom: 1.5rem">Our guests are educated about the process. They expect to pay for premium services, Olaplex treatments, and high-end glosses. They do not haggle over pricing because they understand the value of a perfectly executed, healthy dimensional balayage.</p>
-            <p style="margin-bottom: 1.5rem">If you are a master stylist, you deserve a clientele that recognizes and respects your mastery.</p>
-        `,
-        relatedFunnel: {
-            service: { categoryId: 'hair-coloring', serviceSlug: 'balayage', title: 'Client Spotlight', description: 'See the kind of transformational balayage work our clients book daily.', cta: 'View Results' }
-        }
-    },
-    {
-        id: '12',
-        slug: 'salon-relentless-education',
-        category: 'salon-careers',
-        title: 'Why Relentless Education is the Core of Hair Symmetry',
-        synopsis: 'The beauty industry moves fast. From mastering new dimensional foilayage techniques to social media marketing, learn how we keep our stylists at the cutting edge.',
-        date: 'March 22, 2026',
-        authorId: 'debby',
-        img: '/images/services/hair-coloring.jpg',
-        content: `
-            <p style="margin-bottom: 1.5rem">Education does not end when you get your cosmetology license; that is simply where it begins. The industry literally evolves overnight with new techniques, products, and trends.</p>
-            <h3 style="margin-top: 2rem; margin-bottom: 1rem">In-Salon Mastery Workshops</h3>
-            <p style="margin-bottom: 1.5rem">We frequently bring in elite educators from legacy brands like Olaplex, Moroccanoil, and leading color lines to perform live, hands-on demonstrations right on our salon floor. You won't have to travel or spend thousands out-of-pocket to stay relevant.</p>
-            <h3 style="margin-top: 2rem; margin-bottom: 1rem">Marketing Your Chair</h3>
-            <p style="margin-bottom: 1.5rem">Being a great stylist isn't enough anymore; you have to be a great marketer. Part of our curriculum involves training our stylists on Instagram aesthetics, reel creation, and how to properly photograph their work to maximize digital reach.</p>
-        `
-    },
-    {
-        id: '13',
-        slug: 'true-salon-camaraderie',
-        category: 'salon-careers',
-        title: 'A Zero Drama Workplace: Cultivating True Salon Camaraderie',
-        synopsis: 'The typical salon environment is notoriously cutthroat. Here is how Hair Symmetry built an unwavering family-first culture of support.',
-        date: 'April 02, 2026',
-        authorId: 'debby',
-        img: '/images/services/nails.jpg',
-        content: `
-            <p style="margin-bottom: 1.5rem">We spend the majority of our waking hours at work. If that environment is toxic, competitive, or filled with drama, it rapidly destroys your creativity and your peace of mind.</p>
-            <h3 style="margin-top: 2rem; margin-bottom: 1rem">Collaboration Over Competition</h3>
-            <p style="margin-bottom: 1.5rem">At Hair Symmetry, we strictly enforce a "zero toxicity" policy. If a stylist has a massive, 6-hour color correction in their chair and they run into an unexpected underlying pigment, it is not uncommon to see two other stylists step away from the breakroom to help them formulate the perfect neutralizing gloss.</p>
-            <p style="margin-bottom: 1.5rem">We celebrate each other's fully-booked days. We share tips. We operate as a true family unit because when one chair elevates, the entire salon elevates.</p>
-        `
-    },
-    {
-        id: '14',
-        slug: 'stylist-dedicated-landing-page',
-        category: 'salon-careers',
-        title: 'Digital Real Estate: Why Every Stylist Gets a Dedicated Landing Page',
-        synopsis: 'Your Instagram is great, but having a dedicated SEO-optimized landing page on a high-traffic salon website is how you capture serious, hyper-local clients.',
-        date: 'April 15, 2026',
-        authorId: 'debby',
-        img: '/images/portfolio/highlights-result.jpg',
-        content: `
-            <p style="margin-bottom: 1.5rem">When a new client in Wexford searches "Best Balayage near me," they aren't searching Instagram—they are searching Google. We ensure our stylists capture that traffic.</p>
-            <h3 style="margin-top: 2rem; margin-bottom: 1rem">Your Own Digital Bio</h3>
-            <p style="margin-bottom: 1.5rem">Every stylist who joins our family receives a beautifully designed, dedicated landing page on the official Hair Symmetry website. This page lists your exact specialties, your years of experience, and your direct booking link.</p>
-            <h3 style="margin-top: 2rem; margin-bottom: 1rem">Why It Works</h3>
-            <p style="margin-bottom: 1.5rem">Clients want an expert, not a generalist. By explicitly highlighting your "Claim to Fame" on your own page, potential clients viewing our site can immediately identify that YOU are the exact specialist they need to fix their problem.</p>
-        `
-    },
-    {
-        id: '15',
-        slug: 'publish-beauty-blogs',
-        category: 'salon-careers',
-        title: 'Establish Your Authority: Publishing Blogs on Hair Symmetry',
-        synopsis: 'We empower our stylists to become industry thought leaders by providing them a massive platform to publish beauty blogs directly to our clientele.',
-        date: 'May 01, 2026',
-        authorId: 'debby',
-        img: '/images/portfolio/keratin-extensions-result.jpg',
-        content: `
-            <p style="margin-bottom: 1.5rem">The difference between a good stylist and a highly-sought-after expert is entirely based on authority. When clients perceive you as the ultimate authority, your books fill up.</p>
-            <h3 style="margin-top: 2rem; margin-bottom: 1rem">A Platform for Your Voice</h3>
-            <p style="margin-bottom: 1.5rem">Our platform allows our stylists to author official SEO-optimized blog posts on the Hair Symmetry website. Whether you want to write about the science of Olaplex, the perfect skincare routine, or emerging bridal trends, we give you the stage.</p>
-            <p style="margin-bottom: 1.5rem">These articles are read by thousands of local residents, explicitly establishing you as the resident expert in that specific niche and driving organic bookings straight to your chair.</p>
-        `
-    },
-    {
-        id: '16',
-        slug: 'highlight-stylist-portfolios',
-        category: 'salon-careers',
-        title: 'Visual Proof: Showcasing Your Before & After Portfolio',
-        synopsis: 'Words are great, but in the beauty industry, nothing closes a high-ticket client faster than a stunning before-and-after transformation gallery.',
+        title: 'Everything You Need to Know About Custom Wigs (Before You Buy One)',
+        synopsis: 'Custom wigs are a game-changer — but only when you know what you\'re getting into. Here\'s your complete beginner\'s guide from a stylist who does it every week.',
         date: 'May 10, 2026',
-        authorId: 'debby',
-        img: '/images/services/lashes-and-brows.jpg',
+        authorId: 'adayshia',
+        img: '/images/blog/custom-wigs.jpg',
         content: `
-            <p style="margin-bottom: 1.5rem">Clients are incredibly visual. They do not want to "hope" you can execute a complex platinum card; they want visual proof that you have done it flawlessly before.</p>
-            <h3 style="margin-top: 2rem; margin-bottom: 1rem">Built-In Presentation</h3>
-            <p style="margin-bottom: 1.5rem">Our website architecture features dedicated, high-resolution before-and-after sliders and gallery components specifically designed for your profile. This allows your work to be presented in a premium, magazine-quality format, drastically increasing your conversion rate from casual browser to booked client.</p>
-        `
-    },
-    {
-        id: '17',
-        slug: 'premium-salon-commission',
-        category: 'salon-careers',
-        title: 'Financial Freedom: Understanding Our Premium Commission Model',
-        synopsis: 'We want our stylists financially secure. Dive into how aggressive commission tiers and retail bonuses create unparalleled stability behind the chair.',
-        date: 'May 20, 2026',
-        authorId: 'debby',
-        img: '/images/services/haircut-and-style.jpg',
-        content: `
-            <p style="margin-bottom: 1.5rem">True artistry requires a clear mind. If you are constantly stressed about making rent or fighting low commission splits, your work will inevitably suffer.</p>
-            <h3 style="margin-top: 2rem; margin-bottom: 1rem">Aggressive, Transparent Splits</h3>
-            <p style="margin-bottom: 1.5rem">Hair Symmetry operates on a highly aggressive commission structure designed to reward your hard work immediately. We provide all backbar supplies, an incredible color line, and the luxury environment, while ensuring the lion's share of your labor ends up in your pocket.</p>
-            <p style="margin-bottom: 1.5rem">When paired with retail commissions on premium lines like Moroccanoil and Pureology, our stylists experience rapid, scalable financial stability allowing them to focus entirely on their craft.</p>
-        `
+            <p style="margin-bottom: 1.5rem">Custom wigs are having a serious moment right now — and for good reason. They offer versatility, protection, and the ability to transform your look in minutes. But before you invest in a unit, there are a few things every woman should know. As someone who installs wigs weekly at A Deja Vu Experience, here's what I wish more clients knew from the start.</p>
+
+            <h3 style="margin-top: 2rem; margin-bottom: 1rem">Lace Front vs. Full Lace vs. HD Lace — What's the Difference?</h3>
+            <p style="margin-bottom: 1.5rem">A <strong>lace front wig</strong> has lace only along the hairline, which creates a natural-looking perimeter. It's the most popular and affordable option. A <strong>full lace wig</strong> has lace across the entire cap, which means you can part it anywhere — top, side, middle, or even pull it into a high ponytail. <strong>HD lace</strong> is an ultra-thin, barely-visible lace that melts seamlessly into all skin tones, giving the most undetectable install possible. It's what I use for my glue-down units.</p>
+
+            <h3 style="margin-top: 2rem; margin-bottom: 1rem">What to Expect at Your Wig Install Appointment</h3>
+            <p style="margin-bottom: 1.5rem">At your install appointment, I'll prep your hair by braiding it flat against your head in a way that creates a smooth, natural-looking base. Then I'll trim your lace, customize your hairline, and either glue the wig down or secure it with wig clips depending on your lifestyle preference. I always customize the hairline with baby hair shaping to make it look like it's growing from your scalp.</p>
+
+            <h3 style="margin-top: 2rem; margin-bottom: 1rem">How Long Will It Last?</h3>
+            <p style="margin-bottom: 1.5rem">A professionally glued-down wig install can last 2-4 weeks with proper edge care and nightly wrapping. A non-glue (grip tape or clip) install is designed to be taken on and off daily — perfect for clients who want flexibility. With proper washing and conditioning, a good quality human hair wig can last 1-2 years or more.</p>
+
+            <h3 style="margin-top: 2rem; margin-bottom: 1rem">Ready to Get Started?</h3>
+            <p style="margin-bottom: 1.5rem">Book your wig install at A Deja Vu Experience. I'll walk you through everything from what to purchase to how to care for your unit after. Your first wig install will change your life — I promise. 💕</p>
+        `,
+        relatedFunnel: {
+            service: { categoryId: 'wigs', serviceSlug: 'wig-install-glue', title: 'Book Your Custom Wig Install', description: 'Glued, grip-taped, or clip-in — let\'s find the perfect method for your lifestyle.', cta: 'View Wig Services & Pricing' },
+            product: { id: 'lace-remover', title: 'Wig Care Essentials', description: 'Keep your unit looking fresh with the right lace adhesive remover.', cta: 'Shop Wig Care' },
+            stylist: { id: 'adayshia', title: 'Book with Adayshia', description: '10+ years of wig installs. Your hairline is in great hands.', cta: 'Book Now' }
+        }
     }
 ];

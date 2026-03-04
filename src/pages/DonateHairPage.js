@@ -3,23 +3,23 @@ import wigsImg from '../assets/team/wigs.jpg';
 
 export function DonateHairPage() {
     injectSEO({
-        title: 'Donate Your Hair | Wigs for Kids | Hair Symmetry Wexford PA',
-        description: 'Two easy ways to donate your hair at Hair Symmetry in Wexford, PA. Drop off your pre-cut ponytail or book a donation cut — we handle the rest for Wigs for Kids.',
+        title: 'Donate Your Hair | Wigs for Kids | A Deja Vu Experience Waxahachie TX',
+        description: 'Two easy ways to donate your hair at A Deja Vu Experience in Waxahachie, TX. Drop off your pre-cut ponytail or book a donation cut — we handle the rest for Wigs for Kids.',
         schema: {
             "@context": "https://schema.org",
             "@type": "WebPage",
             "name": "Donate Your Hair — Wigs for Kids",
-            "description": "Hair Symmetry accepts hair donations for Wigs for Kids two ways: drop-off or a booked donation cut appointment.",
+            "description": "A Deja Vu Experience accepts hair donations for Wigs for Kids two ways: drop-off or a booked donation cut appointment.",
             "provider": {
                 "@type": "LocalBusiness",
-                "name": "Hair Symmetry",
-                "telephone": "+17249354450",
+                "name": "A Deja Vu Experience",
+                "telephone": "+19726160459",
                 "address": {
                     "@type": "PostalAddress",
-                    "streetAddress": "2578 Brandt School Rd",
-                    "addressLocality": "Wexford",
-                    "addressRegion": "PA",
-                    "postalCode": "15090"
+                    "streetAddress": "Home-Based Private Suite",
+                    "addressLocality": "Waxahachie",
+                    "addressRegion": "TX",
+                    "postalCode": "75165"
                 }
             }
         }
@@ -35,7 +35,7 @@ export function DonateHairPage() {
                 <span style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 4px; opacity: 0.8; font-weight: bold; display: block; margin-bottom: 1rem;">Community & Giving Back</span>
                 <h1 style="font-size: clamp(2.5rem, 5vw, 4rem); color: white; margin-bottom: 1.5rem; line-height: 1.1;">Donate Your Hair.<br/>Change a Child's Life.</h1>
                 <p style="font-size: 1.2rem; color: white; opacity: 0.9; max-width: 620px; margin: 0 auto 2.5rem; line-height: 1.7;">
-                    Hair Symmetry is a proud <strong>Wigs for Kids</strong> donation partner. We offer <strong>two simple ways</strong> to donate — whether you're already cut and ready, or want us to handle everything from the first snip to the shipping.
+                    A Deja Vu Experience is a proud <strong>Wigs for Kids</strong> donation partner. We offer <strong>two simple ways</strong> to donate — whether you're already cut and ready, or want us to handle everything from the first snip to the shipping.
                 </p>
                 <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
                     <a href="#choose-path" class="btn btn-primary" style="background: white; color: #2d5a3d; border-color: white; font-size: 1rem; padding: 0.9rem 2rem;">Choose Your Donation Path ↓</a>
@@ -61,7 +61,7 @@ export function DonateHairPage() {
                         <div style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 2px; color: #6aab7d; font-weight: bold; margin-bottom: 0.5rem;">Option A</div>
                         <h3 style="font-size: 1.6rem; margin-bottom: 1rem; line-height: 1.2;">Drop Off Your Ponytail</h3>
                         <p style="font-size: 0.95rem; color: #555; line-height: 1.7; flex: 1; margin-bottom: 1.5rem;">
-                            Already had your hair cut? <strong>No problem.</strong> Bring your pre-cut, rubber-banded, and packaged ponytail(s) to Hair Symmetry. We'll weigh, verify, and handle all the shipping directly to Wigs for Kids on your behalf — no post office run needed.
+                            Already had your hair cut? <strong>No problem.</strong> Bring your pre-cut, rubber-banded, and packaged ponytail(s) to A Deja Vu Experience. We'll weigh, verify, and handle all the shipping directly to Wigs for Kids on your behalf — no post office run needed.
                         </p>
                         <ul style="list-style: none; padding: 0; display: flex; flex-direction: column; gap: 0.6rem; margin-bottom: 2rem;">
                             ${[
@@ -79,7 +79,7 @@ export function DonateHairPage() {
                         </ul>
                         <div style="background: #f0f8f2; border-radius: 10px; padding: 1rem 1.25rem; margin-bottom: 1.75rem;">
                             <strong style="font-size: 0.85rem; color: #2d5a3d; display: block; margin-bottom: 0.25rem;">📍 Drop-Off Location</strong>
-                            <span style="font-size: 0.9rem; color: #444;">2578 Brandt School Rd, Wexford, PA 15090<br>Tue–Fri 9am–8pm · Sat 8am–3:30pm</span>
+                            <span style="font-size: 0.9rem; color: #444;">Waxahachie, TX 75165<br>By appointment — address confirmed on booking.</span>
                         </div>
                         <a href="/contact" class="btn btn-outline" style="text-align: center; border-color: #6aab7d; color: #2d5a3d; font-size: 0.95rem; padding: 0.85rem 1.5rem; border-radius: 8px; text-decoration: none; display: block; transition: background 0.2s;" onmouseover="this.style.background='#f0f8f2'" onmouseout="this.style.background='transparent'">View Location & Hours →</a>
                     </div>
@@ -125,7 +125,7 @@ export function DonateHairPage() {
         <section class="section container">
             <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center;">
                 <div style="border-radius: 16px; overflow: hidden; box-shadow: 0 16px 50px rgba(0,0,0,0.12);">
-                    <img src="${wigsImg}" alt="Wigs for Kids hair donation at Hair Symmetry" style="width: 100%; height: 480px; object-fit: cover; display: block;" />
+                    <img src="${wigsImg}" alt="Wigs for Kids hair donation at A Deja Vu Experience" style="width: 100%; height: 480px; object-fit: cover; display: block;" />
                 </div>
                 <div>
                     <span style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 3px; color: var(--c-sage); font-weight: bold; display: block; margin-bottom: 1rem;">About Wigs for Kids</span>
@@ -224,7 +224,7 @@ export function DonateHairPage() {
                         <div style="padding-left: 3.5rem;">
                             <ul style="list-style: none; padding: 0; display: flex; flex-direction: column; gap: 0.65rem; margin-bottom: 1.5rem;">
                                 ${[
-            'Hair Symmetry completes the <strong>online Wigs for Kids Donation Form</strong> and obtains a barcode on your behalf.',
+            'A Deja Vu Experience completes the <strong>online Wigs for Kids Donation Form</strong> and obtains a barcode on your behalf.',
             'Your sealed Ziploc and barcode are packaged and <strong>shipped directly to Wigs for Kids</strong>.',
             'With a barcode, Wigs for Kids sends a <strong>thank you within 60 days</strong>. Without one, allow 4–6 months.'
         ].map(t => `<li style="display: flex; gap: 0.75rem; align-items: flex-start; font-size: 0.95rem; color: #444;"><span style="color: var(--c-sage); font-weight: bold; flex-shrink: 0; margin-top: 2px;">✓</span><span>${t}</span></li>`).join('')}

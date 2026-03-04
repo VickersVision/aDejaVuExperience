@@ -21,7 +21,7 @@ export function BlogPostPage({ slug }) {
     const author = TEAM.find(t => t.id === post.authorId);
 
     injectSEO({
-        title: `${post.title} | Hair Symmetry Blog`,
+        title: `${post.title} | A Deja Vu Experience Blog`,
         description: post.synopsis,
         schema: {
             "@context": "https://schema.org",
@@ -31,7 +31,7 @@ export function BlogPostPage({ slug }) {
             "datePublished": post.date,
             "author": {
                 "@type": "Person",
-                "name": author ? author.name : "Hair Symmetry"
+                "name": author ? author.name : "A Deja Vu Experience"
             }
         }
     });
@@ -68,7 +68,7 @@ export function BlogPostPage({ slug }) {
                                 <img src="${author.img}" alt="${author.name}" style="width: 50px; height: 50px; border-radius: 50%; object-fit: cover;" />
                                 <div style="text-align: left;">
                                     <div style="font-weight: bold; color: var(--c-charcoal);">${author.name}</div>
-                                    <div style="font-size: 0.85rem; color: #777;">${author.role} · Hair Symmetry</div>
+                                    <div style="font-size: 0.85rem; color: #777;">${author.role} · A Deja Vu Experience</div>
                                 </div>
                             </div>
                         ` : ''}
@@ -106,7 +106,7 @@ export function BlogPostPage({ slug }) {
                             <div style="position: absolute; bottom: 1rem; left: 1rem; background: var(--c-sage); color: white; padding: 0.4rem 1rem; border-radius: 20px; font-size: 0.85rem; font-weight: 700; letter-spacing: 2px; text-transform: uppercase;">AFTER</div>
                         </div>
                     </div>
-                    <p style="text-align: center; color: #888; font-size: 0.875rem; margin-top: 1rem; font-style: italic;">Results performed by our team at Hair Symmetry, Wexford PA.</p>
+                    <p style="text-align: center; color: #888; font-size: 0.875rem; margin-top: 1rem; font-style: italic;">Results by Adayshia — A Deja Vu Experience, Waxahachie TX.</p>
                 </div>
                 ` : ''}
 
@@ -114,13 +114,16 @@ export function BlogPostPage({ slug }) {
                 <div class="container" style="max-width: 800px; margin-bottom: 5rem; padding-top: 3rem; border-top: 1px solid var(--c-border);">
                     <div class="grid grid-2" style="gap: 2rem; align-items: start;">
                         <div>
-                            <h3 style="font-size: 1.5rem; margin-bottom: 1rem; color: var(--c-charcoal);">Visit Hair Symmetry</h3>
-                            <p style="margin-bottom: 0.5rem; color: #555;"><strong>Address:</strong><br>10441 Perry Hwy<br>Wexford, PA 15090</p>
-                            <p style="margin-bottom: 1.5rem; color: #555;"><strong>Phone:</strong><br><a href="tel:+17249354450" style="color: var(--c-sage); text-decoration: none; font-weight: bold;">(724) 935-4450</a></p>
-                            <p style="font-size: 0.95rem; color: #777; line-height: 1.6;">Hair Symmetry is Wexford’s premier destination for luxury color, precision cuts, and rejuvenating spa services. Located conveniently on Perry Highway, our experienced team provides unparalleled artistry in a relaxing, family-like atmosphere.</p>
+                            <h3 style="font-size: 1.5rem; margin-bottom: 1rem; color: var(--c-charcoal);">Book with Adayshia</h3>
+                            <p style="margin-bottom: 0.5rem; color: #555;"><strong>Location:</strong><br>Home-Based Private Suite<br>Waxahachie, TX 75165</p>
+                            <p style="margin-bottom: 0.5rem; color: #555;"><em>Address shared day before appointment.</em></p>
+                            <p style="margin-bottom: 1.5rem; color: #555;"><strong>DM to Book:</strong><br><a href="https://www.instagram.com/adejavuexperience/" target="_blank" style="color: var(--c-sage); text-decoration: none; font-weight: bold;">@adejavuexperience</a></p>
+                            <p style="font-size: 0.95rem; color: #777; line-height: 1.6;">A Deja Vu Experience is a luxury home-based private suite in Waxahachie, TX. Adayshia specializes in sew-ins, knotless braids, quick weaves, sleek styles, and custom wigs — crafted with precision and care for every client.</p>
+                            <a href="https://adejavuexperience.as.me/schedule/7d7c90a0" target="_blank" style="display: inline-block; margin-top: 1rem; color: var(--c-sage); font-weight: bold; font-size: 0.9rem; border-bottom: 1px solid var(--c-sage); text-decoration: none;">Book an Appointment ↗</a>
                         </div>
-                        <div style="border-radius: 12px; overflow: hidden; box-shadow: var(--shadow-sm); height: 250px;">
-                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3027.6006456075677!2d-80.0573983234914!3d40.63870834208035!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88348a2ba8aa650b%3A0xea2dc5a7065fc711!2sHair%20Symmetry!5e0!3m2!1sen!2sus!4v1714400000000!5m2!1sen!2sus" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        <div style="border-radius: 12px; overflow: hidden; box-shadow: var(--shadow-sm); height: 250px; background: var(--c-surface); display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 1rem;">
+                            <span style="font-size: 3rem;">📍</span>
+                            <p style="color: var(--c-text-muted); text-align: center; font-size: 0.9rem; margin: 0;">Waxahachie, TX<br><em>Address sent day before appt.</em></p>
                         </div>
                     </div>
                 </div>
@@ -194,7 +197,7 @@ export function BlogPostPage({ slug }) {
                     <div class="container" style="display: flex; align-items: center; justify-content: center; gap: 2rem; flex-wrap: wrap;">
                         <div>
                             <strong style="color: white; font-size: 1.2rem; display: block;">Ready to book?</strong>
-                            <span style="color: rgba(255,255,255,0.85); font-size: 0.95rem;">Hair Symmetry — Wexford, PA</span>
+                            <span style="color: rgba(255,255,255,0.85); font-size: 0.95rem;">A Deja Vu Experience — Waxahachie, TX</span>
                         </div>
                         <a href="/book" style="background: white; color: var(--c-charcoal); padding: 0.875rem 2rem; border-radius: 50px; font-weight: 700; text-decoration: none; font-size: 0.95rem; white-space: nowrap;">📅 Book Online</a>
                         <a href="tel:+17249354450" style="background: rgba(255,255,255,0.15); color: white; padding: 0.875rem 2rem; border-radius: 50px; font-weight: 700; text-decoration: none; font-size: 0.95rem; white-space: nowrap; border: 2px solid rgba(255,255,255,0.3);">📞 (724) 935-4450</a>

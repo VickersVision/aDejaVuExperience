@@ -9,7 +9,7 @@ export function SalonCareersPage() {
         <div class="feature-banner-overlay" style="position: absolute; inset: 0; background: rgba(0,0,0,0.5);"></div>
         <div class="feature-banner-content" style="position: relative; z-index: 2; padding: var(--sp-8) 0; color: white; max-width: 800px; margin: 0 auto; text-align: center;">
           <h1 style="color: white; font-size: 3.5rem; margin-bottom: 1rem;">Our Salon & Your Career</h1>
-          <p style="color: white; font-size: 1.25rem; opacity: 0.9; margin-bottom: 2rem;">Take a look inside Hair Symmetry's premium layout and discover the benefits of joining our elite family of stylists.</p>
+          <p style="color: white; font-size: 1.25rem; opacity: 0.9; margin-bottom: 2rem;">Take a look inside A Deja Vu Experience's private luxury suite and discover what it means to work in a space that truly reflects your artistry.</p>
           <a href="#apply" class="btn" style="background: white; color: var(--c-charcoal); font-weight: bold; font-size: 1.1rem; padding: 1rem 2.5rem;">Explore Benefits & Apply ↓</a>
         </div>
       </section>
@@ -24,7 +24,7 @@ export function SalonCareersPage() {
             <p style="font-size: 1.1rem; line-height: 1.8; margin-bottom: var(--sp-3);">Clients enjoy a pristine, relaxing waiting lounge complemented by our signature aromatic blends. Meanwhile, our secluded washing sanctuary offers a tranquil, whisper-quiet spa experience during deep-conditioning treatments and scalp massages, ensuring your clients feel completely pampered.</p>
             
             <h3 style="margin-top: var(--sp-4); font-size: 1.5rem;">Your Premium Station</h3>
-            <p style="opacity: 0.85; margin-bottom: var(--sp-2);">We believe a master artist needs a masterful toolkit. As a Hair Symmetry stylist, your space includes:</p>
+            <p style="opacity: 0.85; margin-bottom: var(--sp-2);">We believe a master artist needs a masterful toolkit. As a stylist at A Deja Vu Experience, your space includes:</p>
             <ul style="list-style: none; padding: 0; margin-top: var(--sp-2);">
               <li style="margin-bottom: 0.8rem; display: flex; gap: 10px;">
                 <span style="font-size: 1.2rem;">✨</span>
@@ -64,7 +64,7 @@ export function SalonCareersPage() {
           <div style="text-align: center; max-width: 850px; margin: 0 auto 4rem;">
             <span class="overline">Join The Family</span>
             <h2 style="font-size: 2.5rem; margin-bottom: 1rem;">More Than Just a Chair. A True Salon Home.</h2>
-            <p style="font-size: 1.15rem; color: var(--c-charcoal-light); line-height: 1.8;">We aren't just looking to fill a vacancy; we are looking for a new family member. Hair Symmetry operates on the core belief that when stylists support each other, the entire salon elevates. Our team is a tight-knit collective of highly experienced professionals who share formulations, offer second opinions on massive color corrections, and genuinely celebrate each other’s successes.</p>
+            <p style="font-size: 1.15rem; color: var(--c-charcoal-light); line-height: 1.8;">We aren't just looking to fill a vacancy; we are looking for a new family member. A Deja Vu Experience operates on the core belief that when artists support each other, the entire brand elevates. Our collective is a tight-knit group of highly experienced professionals who share techniques, celebrate each other's transformations, and genuinely invest in each other's success.</p>
           </div>
 
           <style>
@@ -109,7 +109,7 @@ export function SalonCareersPage() {
               <a href="/blog/established-elite-clientele" class="scroller-item card career-blog-card">
                 <span class="career-blog-date">March 15, 2026</span>
                 <h3 style="font-size: 1.4rem; margin-bottom: 1rem;">🤝 Established Elite Clientele</h3>
-                <p style="margin-bottom: 1.5rem;">We boast one of the highest retention rates in Wexford. You'll plug directly into an overflowing book of premium, trusting clientele eager for high-ticket color corrections, vivids, and extensions...</p>
+                <p style="margin-bottom: 1.5rem;">We boast one of the highest retention rates in Waxahachie. You’ll plug directly into an overflowing book of premium, trusting clientele eager for high-quality sew-ins, braids, and custom wig experiences...</p>
                 <div class="career-blog-btn">Read More →</div>
               </a>
               <!-- Item 2 -->
@@ -159,7 +159,7 @@ export function SalonCareersPage() {
               <a href="/blog/established-elite-clientele" class="scroller-item card career-blog-card">
                 <span class="career-blog-date">March 15, 2026</span>
                 <h3 style="font-size: 1.4rem; margin-bottom: 1rem;">🤝 Established Elite Clientele</h3>
-                <p style="margin-bottom: 1.5rem;">We boast one of the highest retention rates in Wexford. You'll plug directly into an overflowing book of premium, trusting clientele eager for high-ticket color corrections...</p>
+                <p style="margin-bottom: 1.5rem;">We boast one of the highest retention rates in Waxahachie. You’ll plug directly into an overflowing book of premium, trusting clientele eager for high-quality color corrections...</p>
                 <div class="career-blog-btn">Read More →</div>
               </a>
               <a href="/blog/salon-relentless-education" class="scroller-item card career-blog-card">
@@ -199,7 +199,7 @@ export function SalonCareersPage() {
               <div style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); padding: 1.5rem; border-radius: 8px; display: inline-block;">
                 <h4 style="color: white; margin-bottom: 0.5rem; margin-top:0;">Not a fan of forms?</h4>
                 <p style="color: white; opacity: 0.8; font-size: 0.9rem; margin-bottom: 1rem;">You can safely bypass this system and email us directly with your resume and portfolio.</p>
-                <a href="mailto:hairsymmetry@yahoo.com?subject=Stylist Application" style="display: inline-block; color: var(--c-sage-light); font-weight: bold; text-decoration: underline;">Email your application directly →</a>
+                <a href="mailto:adejavuexperience@gmail.com?subject=Stylist Application" style="display: inline-block; color: var(--c-sage-light); font-weight: bold; text-decoration: underline;">Email your application directly →</a>
               </div>
             </div>
 
@@ -286,7 +286,7 @@ export function SalonCareersPage() {
 
                 <div class="form-group" style="margin-bottom: 1.5rem;">
                   <label class="form-label">Additional Information / Cover Letter</label>
-                  <textarea class="form-control" rows="3" placeholder="Tell us why you'd be a great fit for the Hair Symmetry family..."></textarea>
+                  <textarea class="form-control" rows="3" placeholder="Tell us why you'd be a great fit for the A Deja Vu Experience family..."></textarea>
                 </div>
 
                 <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Application</button>

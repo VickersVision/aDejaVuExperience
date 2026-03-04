@@ -1,72 +1,86 @@
+import { injectSEO } from '../seo.js';
+
 export function AboutPage() {
+    injectSEO({
+        title: 'About Adayshia | A Deja Vu Experience | Waxahachie TX',
+        description: 'Meet Adayshia, the 10+ year hair industry veteran and owner of A Deja Vu Experience in Waxahachie, TX. Protective styles, high-glam installs, and passionate artistry.',
+    });
+
     return `
         <div class="page-transition">
-            <header class="page-hero bg-sage-light text-center py-6">
-                <div class="container">
-                    <span class="overline">Est. 1982</span>
-                    <h1>Our Story</h1>
-                    <p style="font-size: 1.15rem; color: var(--c-charcoal); font-style: italic; max-width: 600px; margin: 0 auto 1.5rem; text-align: center;">
-                        Body and Mind Symmetry. We aim to elevate our customers inside and out by bringing out a sense of harmony, beautiful proportion, and balance.
+            <header class="page-hero bg-sage-light text-center" style="padding: 5rem 1rem 4rem;">
+                <div class="container" style="max-width: 700px; margin: 0 auto;">
+                    <span class="overline">Waxahachie, TX · Home-Based Private Suite</span>
+                    <h1 style="font-style: italic;">Meet Adayshia</h1>
+                    <p style="font-size: 1.15rem; color: var(--c-charcoal-light); font-style: italic; max-width: 600px; margin: 0 auto 1.5rem; text-align: center;">
+                        "Hey beautiful — I'm so glad you're here."
                     </p>
                 </div>
             </header>
 
+            <!-- Story Section -->
             <section class="section container">
-                <div class="grid grid-2" style="align-items: center; gap: var(--sp-6);">
-                    <div>
-                        <img src="/images/home/hero.jpg" alt="Salon interior" style="border-radius: 8px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);" />
+                <div class="grid grid-2" style="align-items: center; gap: var(--sp-8);">
+                    <div style="border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-lg); aspect-ratio: 4/5; max-height: 560px;">
+                        <img src="/images/team/adayshia.jpg" alt="Adayshia — A Deja Vu Experience" 
+                             style="width: 100%; height: 100%; object-fit: cover;"
+                             onerror="this.src='https://images.unsplash.com/photo-1580618672591-eb180b1a973f?w=500&q=80'" />
                     </div>
                     <div>
-                        <h2 class="mb-4">Welcome to Hair Symmetry</h2>
-                        <p class="text-large mb-4">
-                            Located in the heart of Wexford, PA, Hair Symmetry has been a cornerstone of beauty and wellness since 1982. We believe that true beauty stems from a harmonious balance between body and mind. 
+                        <span class="overline">My Story</span>
+                        <h2 style="font-style: italic;">The Hands & Heart Behind the Experience</h2>
+                        <p style="font-size: 1.05rem; line-height: 1.8; margin-bottom: 1.5rem;">
+                            I'm Adayshia — the founder, stylist, and heart of <strong>A Deja Vu Experience</strong>. I've been in the hair industry for over 10 years, and what started as a passion has grown into a calling. I still fall in love with it every single day.
                         </p>
-                        <p class="mb-4">
-                            Our team of highly trained professionals goes above and beyond to provide a relaxing, luxurious atmosphere while delivering cutting-edge styles, vibrant colors, and eco-conscious treatments.
-                            Whether you are visiting us for a routine trim or a complete transformation, we ensure every detail is tailored to your unique lifestyle.
+                        <p style="font-size: 1.05rem; line-height: 1.8; margin-bottom: 1.5rem;">
+                            Whether you're a first-time client or a returning beauty, I want to welcome you to a space where <strong>professionalism meets creativity</strong>. From protective styling to high-glam installs, I specialize in looks that are not only beautiful — but tailored to your lifestyle, hair health, and personal vibe.
                         </p>
-                        <p>
-                            We specialize in environmentally friendly, bond-building products to maintain the integrity of your hair, ensuring you leave our salon looking and feeling your absolute best.
+                        <p style="font-size: 1.05rem; line-height: 1.8; margin-bottom: 2rem;">
+                            My private suite in Waxahachie, TX is a place where you can relax, be yourself, and leave looking and feeling your absolute best. Every appointment is one-on-one, intentional, and made just for you.
                         </p>
+                        <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                            <a href="https://adejavuexperience.as.me/schedule/7d7c90a0" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="background: var(--c-rose); border-color: var(--c-rose); border-radius: 30px;">Book With Me ↗</a>
+                            <a href="https://www.instagram.com/adejavuexperience/" target="_blank" rel="noopener noreferrer" class="btn btn-instagram" style="border-radius: 30px;">📸 Follow My Work</a>
+                        </div>
                     </div>
                 </div>
             </section>
 
+            <!-- Values Section -->
             <section class="section bg-sage-light">
                 <div class="container text-center">
-                    <h2 class="mb-4">Why Choose Us?</h2>
-                    <div class="grid grid-3" style="gap: var(--sp-4);">
-                        <div class="card p-4 bg-white" style="border-radius: 8px;">
-                            <h3 class="mb-2">Expert Stylists</h3>
-                            <p>Our master colorists and stylists continuously refine their craft with industry-leading training.</p>
+                    <span class="overline">My Promise to Every Client</span>
+                    <h2 style="font-style: italic;">What You Can Expect</h2>
+                    <div class="grid grid-3" style="gap: var(--sp-4); margin-top: 3rem;">
+                        <div class="card" style="text-align: left; padding: 2rem;">
+                            <div style="font-size: 2rem; margin-bottom: 1rem;">💕</div>
+                            <h3 style="font-size: 1.2rem; color: var(--c-rose); margin-bottom: 0.75rem;">Hair Health First</h3>
+                            <p style="font-size: 0.95rem; margin: 0;">Every style I create is designed with your natural hair health in mind. Protective styles are truly protective here — not damaging.</p>
                         </div>
-                        <div class="card p-4 bg-white" style="border-radius: 8px;">
-                            <h3 class="mb-2">Eco-Conscious</h3>
-                            <p>We actively choose sustainable, safe formulations to protect both your hair and the environment.</p>
+                        <div class="card" style="text-align: left; padding: 2rem;">
+                            <div style="font-size: 2rem; margin-bottom: 1rem;">🏠</div>
+                            <h3 style="font-size: 1.2rem; color: var(--c-rose); margin-bottom: 0.75rem;">Private & Personal</h3>
+                            <p style="font-size: 0.95rem; margin: 0;">My home-based private suite means the whole appointment is one-on-one. No waiting, no noise — just you, me, and your new look.</p>
                         </div>
-                        <div class="card p-4 bg-white" style="border-radius: 8px;">
-                            <h3 class="mb-2">Relaxing Ambience</h3>
-                            <p>Experience a salon environment designed for your comfort, tranquility, and ultimate relaxation.</p>
+                        <div class="card" style="text-align: left; padding: 2rem;">
+                            <div style="font-size: 2rem; margin-bottom: 1rem;">✨</div>
+                            <h3 style="font-size: 1.2rem; color: var(--c-rose); margin-bottom: 0.75rem;">Tailored to You</h3>
+                            <p style="font-size: 0.95rem; margin: 0;">I take the time to understand your lifestyle, your goals, and your hair before I ever touch a needle or section a braid. Your result is uniquely yours.</p>
                         </div>
                     </div>
                 </div>
-            </section>
-
-            <!-- Meet the team section -->
-            <section class="section container text-center">
-                <h2 class="mb-2">Meet the Artists</h2>
-                <p style="color: #666; max-width: 500px; margin: 0 auto 2rem; font-size: 1.05rem;">Our team of stylists, colorists, and beauty experts are here to make your vision a reality.</p>
-                <a href="/the-team" class="btn btn-outline" style="border-radius: 50px; padding: 0.875rem 2.5rem; margin-bottom: 1rem;">Meet Our Team →</a>
             </section>
 
             <!-- Booking CTA Banner -->
             <section style="background: var(--c-charcoal); padding: 5rem 2rem; text-align: center;">
                 <div class="container" style="max-width: 700px;">
-                    <h2 style="color: white; margin-bottom: 1rem;">Ready for Your Next Look?</h2>
-                    <p style="color: rgba(255,255,255,0.75); font-size: 1.1rem; margin-bottom: 2.5rem; max-width: 500px; margin-left: auto; margin-right: auto;">Whether it's a fresh cut, a color refresh, or a full transformation — our team is ready. Book online or call us directly.</p>
+                    <h2 style="color: white; margin-bottom: 1rem; font-style: italic;">Ready for Your Deja Vu Moment?</h2>
+                    <p style="color: rgba(255,255,255,0.75); font-size: 1.1rem; margin-bottom: 2.5rem; max-width: 500px; margin-left: auto; margin-right: auto;">Whether it's a sew-in, braids, a quick weave, or a sleek look — Adayshia is ready. Book online in minutes.</p>
                     <div style="display: flex; gap: 1.25rem; justify-content: center; flex-wrap: wrap;">
-                        <a href="/book" style="background: var(--c-sage); color: white; padding: 1rem 2.5rem; border-radius: 50px; font-weight: 700; text-decoration: none; font-size: 1rem;">📅 Book Appointment</a>
-                        <a href="tel:+17249354450" style="background: transparent; color: white; padding: 1rem 2.5rem; border-radius: 50px; font-weight: 700; text-decoration: none; border: 2px solid rgba(255,255,255,0.4); font-size: 1rem;">📞 (724) 935-4450</a>
+                        <a href="https://adejavuexperience.as.me/schedule/7d7c90a0" target="_blank" rel="noopener noreferrer" 
+                           style="background: var(--c-rose); color: white; padding: 1rem 2.5rem; border-radius: 30px; font-weight: 700; text-decoration: none; font-size: 1rem;">📅 Book Appointment ↗</a>
+                        <a href="https://www.instagram.com/adejavuexperience/" target="_blank" rel="noopener noreferrer"
+                           style="background: linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045); color: white; padding: 1rem 2rem; border-radius: 30px; font-weight: 700; text-decoration: none; border: none; font-size: 1rem;">📸 See My Work</a>
                     </div>
                 </div>
             </section>
